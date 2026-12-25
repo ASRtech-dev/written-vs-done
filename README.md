@@ -38,18 +38,7 @@ Every Monday, n8n writes to the owner of each procedure. The owner decides on a 
 
 ![n8n runs the weekly check, the owner reads the email and decides on a form, and the team gets version 4.](docs/media/n8n.gif)
 
-```mermaid
-flowchart LR
-    T[Closed tickets] --> A["AI reads<br>what was done"]
-    P[Procedures] --> C
-    A --> C["Python compares<br>dates, amounts, limits"]
-    C --> S["SQL finds<br>the pattern"]
-    S --> E["n8n writes<br>to the owner"]
-    E --> D{"A person<br>decides"}
-    D -->|the document is old| V[New version, team informed]
-    D -->|the team needs help| L[Team lead helps in private]
-    D -->|allowed exception| N[Nothing changes]
-```
+![AI reads what each ticket says was done, Python compares it with the procedure, SQL finds the pattern, n8n asks the owner, and a person decides: the document is old, the team needs help, or it is an allowed exception.](docs/media/how.png)
 
 The AI never says who is right. It reports what a note says and copies the words that prove it. A quote that is not in the ticket is refused.
 
@@ -83,13 +72,13 @@ Three things changed: the quote is now required, a refused answer gets one secon
 
 ## Run it
 
-Python 3.11 or newer. There is nothing else to install.
+Python 3.11 or newer. There is nothing else to install. The demo opens at http://localhost:8088, or with `Open_demo.bat` on Windows.
 
 ```bash
-python -m written_vs_done find       # where written and done differ
-python -m written_vs_done measure    # repeats the numbers above, no key needed
-python -m http.server 8088 -d docs   # the demo, on http://localhost:8088 (Windows: Open_demo.bat)
-python -m unittest                   # the tests
+python -m written_vs_done find      # what differs
+python -m written_vs_done measure   # the numbers above, no key needed
+python -m http.server 8088 -d docs  # the demo
+python -m unittest                  # the tests
 ```
 
 **With n8n and a pretend mailbox:** run `docker compose up`, open http://localhost:5680, choose the workflow "weekly check" and press *Execute*. The emails arrive at http://localhost:8026.

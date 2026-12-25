@@ -1,0 +1,2067 @@
+{
+ "about": "What was planted on purpose. Only the measurement reads this file; the comparison never does.",
+ "findings": {
+  "P01-R1": "match",
+  "P01-R2": "practice",
+  "P02-R1": "document",
+  "P02-R2": "exception",
+  "P03-R1": "exception",
+  "P03-R2": "document",
+  "P04-R1": "practice",
+  "P04-R2": "match",
+  "P05-R1": "match",
+  "P05-R2": "document",
+  "P06-R1": "match",
+  "P06-R2": "practice",
+  "P07-R1": "document",
+  "P07-R2": "match",
+  "P08-R1": "match",
+  "P08-R2": "practice",
+  "P09-R1": "exception",
+  "P09-R2": "match",
+  "P10-R1": "document",
+  "P10-R2": "match",
+  "P11-R1": "match",
+  "P11-R2": "document",
+  "P12-R1": "document",
+  "P12-R2": "match",
+  "P13-R1": "practice",
+  "P13-R2": "match",
+  "P14-R1": "exception",
+  "P14-R2": "practice",
+  "P15-R1": "document",
+  "P15-R2": "match",
+  "P16-R1": "exception",
+  "P16-R2": "match",
+  "P17-R1": "match",
+  "P17-R2": "document",
+  "P18-R1": "practice",
+  "P18-R2": "match",
+  "P19-R1": "match",
+  "P19-R2": "exception",
+  "P20-R1": "match",
+  "P20-R2": "document",
+  "P21-R1": "match",
+  "P21-R2": "document",
+  "P22-R1": "practice",
+  "P22-R2": "match",
+  "P23-R1": "exception",
+  "P23-R2": "match",
+  "P24-R1": "practice",
+  "P24-R2": "match",
+  "P25-R1": "practice",
+  "P25-R2": "exception",
+  "P26-R1": "document",
+  "P26-R2": "match",
+  "P27-R1": "exception",
+  "P27-R2": "document",
+  "P28-R1": "match",
+  "P28-R2": "document",
+  "P29-R1": "practice",
+  "P29-R2": "match",
+  "P30-R1": "match",
+  "P30-R2": "exception"
+ },
+ "tickets": {
+  "T001": {
+   "P03-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P03-R2": {
+    "value": "nordpost",
+    "result": "follows"
+   }
+  },
+  "T002": {
+   "P07-R1": {
+    "value": 9,
+    "result": "follows"
+   },
+   "P07-R2": {
+    "value": "email",
+    "result": "follows"
+   }
+  },
+  "T003": {
+   "P12-R1": {
+    "value": 45,
+    "result": "follows"
+   },
+   "P12-R2": {
+    "value": "finance",
+    "result": "follows"
+   }
+  },
+  "T004": {
+   "P01-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P01-R2": {
+    "value": 5,
+    "result": "follows"
+   }
+  },
+  "T005": {
+   "P05-R1": {
+    "value": "refurbished",
+    "result": "follows"
+   },
+   "P05-R2": {
+    "value": 4,
+    "result": "follows"
+   }
+  },
+  "T006": {
+   "P11-R1": {
+    "value": 5,
+    "result": "follows"
+   },
+   "P11-R2": {
+    "value": "yes",
+    "result": "follows"
+   }
+  },
+  "T007": {
+   "P02-R1": {
+    "value": 50,
+    "result": "follows"
+   },
+   "P02-R2": {
+    "value": "before",
+    "result": "follows"
+   }
+  },
+  "T008": {
+   "P06-R1": {
+    "value": 6,
+    "result": "follows"
+   },
+   "P06-R2": {
+    "value": "original",
+    "result": "follows"
+   }
+  },
+  "T009": {
+   "P10-R1": {
+    "value": 6,
+    "result": "follows"
+   },
+   "P10-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T010": {
+   "P20-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P20-R2": {
+    "value": 150,
+    "result": "follows"
+   }
+  },
+  "T011": {
+   "P04-R1": {
+    "value": "report",
+    "result": "follows"
+   },
+   "P04-R2": {
+    "value": 12,
+    "result": "follows"
+   }
+  },
+  "T012": {
+   "P15-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P15-R2": {
+    "value": 15,
+    "result": "follows"
+   }
+  },
+  "T013": {
+   "P21-R1": {
+    "value": "purchase",
+    "result": "follows"
+   },
+   "P21-R2": {
+    "value": 3,
+    "result": "follows"
+   }
+  },
+  "T014": {
+   "P28-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P28-R2": {
+    "value": "sms",
+    "result": "follows"
+   }
+  },
+  "T015": {
+   "P14-R1": {
+    "value": 60,
+    "result": "follows"
+   },
+   "P14-R2": {
+    "value": 0,
+    "result": "follows"
+   }
+  },
+  "T016": {
+   "P27-R1": {
+    "value": 74,
+    "result": "follows"
+   },
+   "P27-R2": {
+    "value": "shop",
+    "result": "follows"
+   }
+  },
+  "T017": {
+   "P13-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P13-R2": {
+    "value": 3,
+    "result": "follows"
+   }
+  },
+  "T018": {
+   "P08-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P08-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T019": {
+   "P17-R1": {
+    "value": 35,
+    "result": "follows"
+   },
+   "P17-R2": {
+    "value": "receipt",
+    "result": "follows"
+   }
+  },
+  "T020": {
+   "P09-R1": {
+    "value": 240,
+    "result": "follows"
+   },
+   "P09-R2": {
+    "value": "centre",
+    "result": "follows"
+   }
+  },
+  "T021": {
+   "P16-R1": {
+    "value": 20,
+    "result": "follows"
+   },
+   "P16-R2": {
+    "value": "lead",
+    "result": "follows"
+   }
+  },
+  "T022": {
+   "P19-R1": {
+    "value": 75,
+    "result": "follows"
+   },
+   "P19-R2": {
+    "value": 3,
+    "result": "follows"
+   }
+  },
+  "T023": {
+   "P01-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P01-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T024": {
+   "P18-R1": {
+    "value": "written",
+    "result": "follows"
+   },
+   "P18-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T025": {
+   "P26-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P26-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T026": {
+   "P03-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P03-R2": {
+    "value": "relay",
+    "result": "differs"
+   }
+  },
+  "T027": {
+   "P22-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P22-R2": {
+    "value": "mailbox",
+    "result": "follows"
+   }
+  },
+  "T028": {
+   "P29-R1": {
+    "value": "id",
+    "result": "follows"
+   },
+   "P29-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T029": {
+   "P23-R1": {
+    "value": 15,
+    "result": "follows"
+   },
+   "P23-R2": {
+    "value": 3,
+    "result": "follows"
+   }
+  },
+  "T030": {
+   "P04-R1": {
+    "value": "none",
+    "result": "differs"
+   },
+   "P04-R2": {
+    "value": 24,
+    "result": "follows"
+   }
+  },
+  "T031": {
+   "P24-R1": {
+    "value": 10,
+    "result": "follows"
+   },
+   "P24-R2": {
+    "value": 24,
+    "result": "follows"
+   }
+  },
+  "T032": {
+   "P12-R1": {
+    "value": 52,
+    "result": "differs"
+   },
+   "P12-R2": {
+    "value": "finance",
+    "result": "follows"
+   }
+  },
+  "T033": {
+   "P25-R1": {
+    "value": 12,
+    "result": "follows"
+   },
+   "P25-R2": {
+    "value": 150,
+    "result": "follows"
+   }
+  },
+  "T034": {
+   "P01-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P01-R2": {
+    "value": 72,
+    "result": "differs"
+   }
+  },
+  "T035": {
+   "P06-R1": {
+    "value": 4,
+    "result": "follows"
+   },
+   "P06-R2": {
+    "value": "voucher",
+    "result": "differs"
+   }
+  },
+  "T036": {
+   "P10-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P10-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T037": {
+   "P30-R1": {
+    "value": 0,
+    "result": "follows"
+   },
+   "P30-R2": {
+    "value": 12,
+    "result": "follows"
+   }
+  },
+  "T038": {
+   "P07-R1": {
+    "value": 23,
+    "result": "differs"
+   },
+   "P07-R2": {
+    "value": "email",
+    "result": "follows"
+   }
+  },
+  "T039": {
+   "P13-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P13-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T040": {
+   "P08-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P08-R2": {
+    "value": 4,
+    "result": "differs"
+   }
+  },
+  "T041": {
+   "P11-R1": {
+    "value": 4,
+    "result": "follows"
+   },
+   "P11-R2": {
+    "value": "no",
+    "result": "differs"
+   }
+  },
+  "T042": {
+   "P20-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P20-R2": {
+    "value": 120,
+    "result": "differs"
+   }
+  },
+  "T043": {
+   "P02-R1": {
+    "value": 35,
+    "result": "differs"
+   },
+   "P02-R2": {
+    "value": "before",
+    "result": "follows"
+   }
+  },
+  "T044": {
+   "P14-R1": {
+    "value": 45,
+    "result": "follows"
+   },
+   "P14-R2": {
+    "value": 35,
+    "result": "differs"
+   }
+  },
+  "T045": {
+   "P05-R1": {
+    "value": "refurbished",
+    "result": "follows"
+   },
+   "P05-R2": {
+    "value": 9,
+    "result": "differs"
+   }
+  },
+  "T046": {
+   "P15-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P15-R2": {
+    "value": 14,
+    "result": "follows"
+   }
+  },
+  "T047": {
+   "P09-R1": {
+    "value": 420,
+    "result": "exception"
+   },
+   "P09-R2": {
+    "value": "centre",
+    "result": "follows"
+   }
+  },
+  "T048": {
+   "P28-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P28-R2": {
+    "value": "email",
+    "result": "differs"
+   }
+  },
+  "T049": {
+   "P04-R1": {
+    "value": "report",
+    "result": "follows"
+   },
+   "P04-R2": {
+    "value": 36,
+    "result": "follows"
+   }
+  },
+  "T050": {
+   "P17-R1": {
+    "value": 49,
+    "result": "follows"
+   },
+   "P17-R2": {
+    "value": "statement",
+    "result": "differs"
+   }
+  },
+  "T051": {
+   "P03-R1": {
+    "value": 5,
+    "result": "exception"
+   },
+   "P03-R2": {
+    "value": "relay",
+    "result": "differs"
+   }
+  },
+  "T052": {
+   "P18-R1": {
+    "value": "verbal",
+    "result": "differs"
+   },
+   "P18-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T053": {
+   "P19-R1": {
+    "value": 75,
+    "result": "follows"
+   },
+   "P19-R2": {
+    "value": 48,
+    "result": "exception"
+   }
+  },
+  "T054": {
+   "P01-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P01-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T055": {
+   "P16-R1": {
+    "value": 55,
+    "result": "exception"
+   },
+   "P16-R2": {
+    "value": "lead",
+    "result": "follows"
+   }
+  },
+  "T056": {
+   "P21-R1": {
+    "value": "purchase",
+    "result": "follows"
+   },
+   "P21-R2": {
+    "value": 7,
+    "result": "differs"
+   }
+  },
+  "T057": {
+   "P22-R1": {
+    "value": 30,
+    "result": "differs"
+   },
+   "P22-R2": {
+    "value": "mailbox",
+    "result": "follows"
+   }
+  },
+  "T058": {
+   "P02-R1": {
+    "value": 35,
+    "result": "differs"
+   },
+   "P02-R2": {
+    "value": "after",
+    "result": "exception"
+   }
+  },
+  "T059": {
+   "P12-R1": {
+    "value": 52,
+    "result": "differs"
+   },
+   "P12-R2": {
+    "value": "finance",
+    "result": "follows"
+   }
+  },
+  "T060": {
+   "P26-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P26-R2": {
+    "value": 3,
+    "result": "follows"
+   }
+  },
+  "T061": {
+   "P29-R1": {
+    "value": "order",
+    "result": "differs"
+   },
+   "P29-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T062": {
+   "P08-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P08-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T063": {
+   "P11-R1": {
+    "value": 7,
+    "result": "follows"
+   },
+   "P11-R2": {
+    "value": "no",
+    "result": "differs"
+   }
+  },
+  "T064": {
+   "P23-R1": {
+    "value": 0,
+    "result": "exception"
+   },
+   "P23-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T065": {
+   "P10-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P10-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T066": {
+   "P24-R1": {
+    "value": 20,
+    "result": "differs"
+   },
+   "P24-R2": {
+    "value": 5,
+    "result": "follows"
+   }
+  },
+  "T067": {
+   "P27-R1": {
+    "value": 71,
+    "result": "follows"
+   },
+   "P27-R2": {
+    "value": "centre",
+    "result": "differs"
+   }
+  },
+  "T068": {
+   "P13-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P13-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T069": {
+   "P06-R1": {
+    "value": 9,
+    "result": "follows"
+   },
+   "P06-R2": {
+    "value": "original",
+    "result": "follows"
+   }
+  },
+  "T070": {
+   "P20-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P20-R2": {
+    "value": 120,
+    "result": "differs"
+   }
+  },
+  "T071": {
+   "P25-R1": {
+    "value": 95,
+    "result": "differs"
+   },
+   "P25-R2": {
+    "value": 180,
+    "result": "follows"
+   }
+  },
+  "T072": {
+   "P07-R1": {
+    "value": 27,
+    "result": "differs"
+   },
+   "P07-R2": {
+    "value": "email",
+    "result": "follows"
+   }
+  },
+  "T073": {
+   "P14-R1": {
+    "value": 110,
+    "result": "exception"
+   },
+   "P14-R2": {
+    "value": 0,
+    "result": "follows"
+   }
+  },
+  "T074": {
+   "P30-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P30-R2": {
+    "value": 47,
+    "result": "exception"
+   }
+  },
+  "T075": {
+   "P05-R1": {
+    "value": "refurbished",
+    "result": "follows"
+   },
+   "P05-R2": {
+    "value": 8,
+    "result": "differs"
+   }
+  },
+  "T076": {
+   "P09-R1": {
+    "value": 180,
+    "result": "follows"
+   },
+   "P09-R2": {
+    "value": "centre",
+    "result": "follows"
+   }
+  },
+  "T077": {
+   "P04-R1": {
+    "value": "report",
+    "result": "follows"
+   },
+   "P04-R2": {
+    "value": 6,
+    "result": "follows"
+   }
+  },
+  "T078": {
+   "P15-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P15-R2": {
+    "value": 16,
+    "result": "follows"
+   }
+  },
+  "T079": {
+   "P16-R1": {
+    "value": 30,
+    "result": "follows"
+   },
+   "P16-R2": {
+    "value": "lead",
+    "result": "follows"
+   }
+  },
+  "T080": {
+   "P18-R1": {
+    "value": "written",
+    "result": "follows"
+   },
+   "P18-R2": {
+    "value": 3,
+    "result": "follows"
+   }
+  },
+  "T081": {
+   "P17-R1": {
+    "value": 72,
+    "result": "follows"
+   },
+   "P17-R2": {
+    "value": "statement",
+    "result": "differs"
+   }
+  },
+  "T082": {
+   "P19-R1": {
+    "value": 75,
+    "result": "follows"
+   },
+   "P19-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T083": {
+   "P28-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P28-R2": {
+    "value": "email",
+    "result": "differs"
+   }
+  },
+  "T084": {
+   "P02-R1": {
+    "value": 35,
+    "result": "differs"
+   },
+   "P02-R2": {
+    "value": "before",
+    "result": "follows"
+   }
+  },
+  "T085": {
+   "P12-R1": {
+    "value": 52,
+    "result": "differs"
+   },
+   "P12-R2": {
+    "value": "finance",
+    "result": "follows"
+   }
+  },
+  "T086": {
+   "P01-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P01-R2": {
+    "value": 96,
+    "result": "differs"
+   }
+  },
+  "T087": {
+   "P03-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P03-R2": {
+    "value": "relay",
+    "result": "differs"
+   }
+  },
+  "T088": {
+   "P10-R1": {
+    "value": 3,
+    "result": "differs"
+   },
+   "P10-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T089": {
+   "P21-R1": {
+    "value": "purchase",
+    "result": "follows"
+   },
+   "P21-R2": {
+    "value": 6,
+    "result": "differs"
+   }
+  },
+  "T090": {
+   "P07-R1": {
+    "value": 20,
+    "result": "differs"
+   },
+   "P07-R2": {
+    "value": "email",
+    "result": "follows"
+   }
+  },
+  "T091": {
+   "P11-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P11-R2": {
+    "value": "no",
+    "result": "differs"
+   }
+  },
+  "T092": {
+   "P22-R1": {
+    "value": 6,
+    "result": "follows"
+   },
+   "P22-R2": {
+    "value": "mailbox",
+    "result": "follows"
+   }
+  },
+  "T093": {
+   "P06-R1": {
+    "value": 10,
+    "result": "follows"
+   },
+   "P06-R2": {
+    "value": "original",
+    "result": "follows"
+   }
+  },
+  "T094": {
+   "P08-R1": {
+    "value": 0,
+    "result": "follows"
+   },
+   "P08-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T095": {
+   "P23-R1": {
+    "value": 15,
+    "result": "follows"
+   },
+   "P23-R2": {
+    "value": 4,
+    "result": "follows"
+   }
+  },
+  "T096": {
+   "P26-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P26-R2": {
+    "value": 5,
+    "result": "follows"
+   }
+  },
+  "T097": {
+   "P05-R1": {
+    "value": "refurbished",
+    "result": "follows"
+   },
+   "P05-R2": {
+    "value": 8,
+    "result": "differs"
+   }
+  },
+  "T098": {
+   "P13-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P13-R2": {
+    "value": 6,
+    "result": "follows"
+   }
+  },
+  "T099": {
+   "P24-R1": {
+    "value": 5,
+    "result": "follows"
+   },
+   "P24-R2": {
+    "value": 48,
+    "result": "follows"
+   }
+  },
+  "T100": {
+   "P29-R1": {
+    "value": "id",
+    "result": "follows"
+   },
+   "P29-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T101": {
+   "P09-R1": {
+    "value": 295,
+    "result": "follows"
+   },
+   "P09-R2": {
+    "value": "centre",
+    "result": "follows"
+   }
+  },
+  "T102": {
+   "P20-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P20-R2": {
+    "value": 120,
+    "result": "differs"
+   }
+  },
+  "T103": {
+   "P25-R1": {
+    "value": 30,
+    "result": "follows"
+   },
+   "P25-R2": {
+    "value": 320,
+    "result": "exception"
+   }
+  },
+  "T104": {
+   "P14-R1": {
+    "value": 80,
+    "result": "follows"
+   },
+   "P14-R2": {
+    "value": 0,
+    "result": "follows"
+   }
+  },
+  "T105": {
+   "P27-R1": {
+    "value": 91,
+    "result": "exception"
+   },
+   "P27-R2": {
+    "value": "centre",
+    "result": "differs"
+   }
+  },
+  "T106": {
+   "P03-R1": {
+    "value": 4,
+    "result": "exception"
+   },
+   "P03-R2": {
+    "value": "relay",
+    "result": "differs"
+   }
+  },
+  "T107": {
+   "P15-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P15-R2": {
+    "value": 14,
+    "result": "follows"
+   }
+  },
+  "T108": {
+   "P04-R1": {
+    "value": "none",
+    "result": "differs"
+   },
+   "P04-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T109": {
+   "P16-R1": {
+    "value": 15,
+    "result": "follows"
+   },
+   "P16-R2": {
+    "value": "lead",
+    "result": "follows"
+   }
+  },
+  "T110": {
+   "P30-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P30-R2": {
+    "value": 28,
+    "result": "follows"
+   }
+  },
+  "T111": {
+   "P02-R1": {
+    "value": 35,
+    "result": "differs"
+   },
+   "P02-R2": {
+    "value": "before",
+    "result": "follows"
+   }
+  },
+  "T112": {
+   "P17-R1": {
+    "value": 80,
+    "result": "follows"
+   },
+   "P17-R2": {
+    "value": "statement",
+    "result": "differs"
+   }
+  },
+  "T113": {
+   "P12-R1": {
+    "value": 54,
+    "result": "differs"
+   },
+   "P12-R2": {
+    "value": "finance",
+    "result": "follows"
+   }
+  },
+  "T114": {
+   "P18-R1": {
+    "value": "written",
+    "result": "follows"
+   },
+   "P18-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T115": {
+   "P10-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P10-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T116": {
+   "P19-R1": {
+    "value": 75,
+    "result": "follows"
+   },
+   "P19-R2": {
+    "value": 5,
+    "result": "follows"
+   }
+  },
+  "T117": {
+   "P28-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P28-R2": {
+    "value": "email",
+    "result": "differs"
+   }
+  },
+  "T118": {
+   "P01-R1": {
+    "value": 4,
+    "result": "follows"
+   },
+   "P01-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T119": {
+   "P11-R1": {
+    "value": 6,
+    "result": "follows"
+   },
+   "P11-R2": {
+    "value": "no",
+    "result": "differs"
+   }
+  },
+  "T120": {
+   "P22-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P22-R2": {
+    "value": "mailbox",
+    "result": "follows"
+   }
+  },
+  "T121": {
+   "P06-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P06-R2": {
+    "value": "voucher",
+    "result": "differs"
+   }
+  },
+  "T122": {
+   "P21-R1": {
+    "value": "purchase",
+    "result": "follows"
+   },
+   "P21-R2": {
+    "value": 8,
+    "result": "differs"
+   }
+  },
+  "T123": {
+   "P05-R1": {
+    "value": "refurbished",
+    "result": "follows"
+   },
+   "P05-R2": {
+    "value": 9,
+    "result": "differs"
+   }
+  },
+  "T124": {
+   "P08-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P08-R2": {
+    "value": 5,
+    "result": "differs"
+   }
+  },
+  "T125": {
+   "P23-R1": {
+    "value": 15,
+    "result": "follows"
+   },
+   "P23-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T126": {
+   "P24-R1": {
+    "value": 10,
+    "result": "follows"
+   },
+   "P24-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T127": {
+   "P07-R1": {
+    "value": 29,
+    "result": "differs"
+   },
+   "P07-R2": {
+    "value": "email",
+    "result": "follows"
+   }
+  },
+  "T128": {
+   "P09-R1": {
+    "value": 390,
+    "result": "exception"
+   },
+   "P09-R2": {
+    "value": "centre",
+    "result": "follows"
+   }
+  },
+  "T129": {
+   "P14-R1": {
+    "value": 30,
+    "result": "follows"
+   },
+   "P14-R2": {
+    "value": 50,
+    "result": "differs"
+   }
+  },
+  "T130": {
+   "P26-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P26-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T131": {
+   "P03-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P03-R2": {
+    "value": "relay",
+    "result": "differs"
+   }
+  },
+  "T132": {
+   "P20-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P20-R2": {
+    "value": 120,
+    "result": "differs"
+   }
+  },
+  "T133": {
+   "P29-R1": {
+    "value": "id",
+    "result": "follows"
+   },
+   "P29-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T134": {
+   "P13-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P13-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T135": {
+   "P16-R1": {
+    "value": 60,
+    "result": "exception"
+   },
+   "P16-R2": {
+    "value": "lead",
+    "result": "follows"
+   }
+  },
+  "T136": {
+   "P25-R1": {
+    "value": 45,
+    "result": "follows"
+   },
+   "P25-R2": {
+    "value": 90,
+    "result": "follows"
+   }
+  },
+  "T137": {
+   "P04-R1": {
+    "value": "report",
+    "result": "follows"
+   },
+   "P04-R2": {
+    "value": 48,
+    "result": "follows"
+   }
+  },
+  "T138": {
+   "P27-R1": {
+    "value": 79,
+    "result": "follows"
+   },
+   "P27-R2": {
+    "value": "centre",
+    "result": "differs"
+   }
+  },
+  "T139": {
+   "P15-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P15-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T140": {
+   "P17-R1": {
+    "value": 28,
+    "result": "follows"
+   },
+   "P17-R2": {
+    "value": "statement",
+    "result": "differs"
+   }
+  },
+  "T141": {
+   "P30-R1": {
+    "value": 0,
+    "result": "follows"
+   },
+   "P30-R2": {
+    "value": 5,
+    "result": "follows"
+   }
+  },
+  "T142": {
+   "P02-R1": {
+    "value": 35,
+    "result": "differs"
+   },
+   "P02-R2": {
+    "value": "after",
+    "result": "exception"
+   }
+  },
+  "T143": {
+   "P18-R1": {
+    "value": "verbal",
+    "result": "differs"
+   },
+   "P18-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T144": {
+   "P12-R1": {
+    "value": 52,
+    "result": "differs"
+   },
+   "P12-R2": {
+    "value": "finance",
+    "result": "follows"
+   }
+  },
+  "T145": {
+   "P10-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P10-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T146": {
+   "P28-R1": {
+    "value": 3,
+    "result": "follows"
+   },
+   "P28-R2": {
+    "value": "email",
+    "result": "differs"
+   }
+  },
+  "T147": {
+   "P05-R1": {
+    "value": "refurbished",
+    "result": "follows"
+   },
+   "P05-R2": {
+    "value": 7,
+    "result": "differs"
+   }
+  },
+  "T148": {
+   "P11-R1": {
+    "value": 5,
+    "result": "follows"
+   },
+   "P11-R2": {
+    "value": "no",
+    "result": "differs"
+   }
+  },
+  "T149": {
+   "P19-R1": {
+    "value": 75,
+    "result": "follows"
+   },
+   "P19-R2": {
+    "value": 40,
+    "result": "exception"
+   }
+  },
+  "T150": {
+   "P22-R1": {
+    "value": 26,
+    "result": "differs"
+   },
+   "P22-R2": {
+    "value": "mailbox",
+    "result": "follows"
+   }
+  },
+  "T151": {
+   "P06-R1": {
+    "value": 8,
+    "result": "follows"
+   },
+   "P06-R2": {
+    "value": "original",
+    "result": "follows"
+   }
+  },
+  "T152": {
+   "P08-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P08-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T153": {
+   "P01-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P01-R2": {
+    "value": 10,
+    "result": "follows"
+   }
+  },
+  "T154": {
+   "P09-R1": {
+    "value": 130,
+    "result": "follows"
+   },
+   "P09-R2": {
+    "value": "centre",
+    "result": "follows"
+   }
+  },
+  "T155": {
+   "P23-R1": {
+    "value": 0,
+    "result": "exception"
+   },
+   "P23-R2": {
+    "value": 3,
+    "result": "follows"
+   }
+  },
+  "T156": {
+   "P26-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P26-R2": {
+    "value": 6,
+    "result": "follows"
+   }
+  },
+  "T157": {
+   "P03-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P03-R2": {
+    "value": "relay",
+    "result": "differs"
+   }
+  },
+  "T158": {
+   "P07-R1": {
+    "value": 25,
+    "result": "differs"
+   },
+   "P07-R2": {
+    "value": "email",
+    "result": "follows"
+   }
+  },
+  "T159": {
+   "P14-R1": {
+    "value": 100,
+    "result": "exception"
+   },
+   "P14-R2": {
+    "value": 0,
+    "result": "follows"
+   }
+  },
+  "T160": {
+   "P21-R1": {
+    "value": "purchase",
+    "result": "follows"
+   },
+   "P21-R2": {
+    "value": 6,
+    "result": "differs"
+   }
+  },
+  "T161": {
+   "P24-R1": {
+    "value": 25,
+    "result": "differs"
+   },
+   "P24-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T162": {
+   "P13-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P13-R2": {
+    "value": 24,
+    "result": "follows"
+   }
+  },
+  "T163": {
+   "P16-R1": {
+    "value": 25,
+    "result": "follows"
+   },
+   "P16-R2": {
+    "value": "lead",
+    "result": "follows"
+   }
+  },
+  "T164": {
+   "P20-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P20-R2": {
+    "value": 120,
+    "result": "differs"
+   }
+  },
+  "T165": {
+   "P29-R1": {
+    "value": "order",
+    "result": "differs"
+   },
+   "P29-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T166": {
+   "P18-R1": {
+    "value": "written",
+    "result": "follows"
+   },
+   "P18-R2": {
+    "value": 0,
+    "result": "follows"
+   }
+  },
+  "T167": {
+   "P25-R1": {
+    "value": 75,
+    "result": "differs"
+   },
+   "P25-R2": {
+    "value": 120,
+    "result": "follows"
+   }
+  },
+  "T168": {
+   "P17-R1": {
+    "value": 60,
+    "result": "follows"
+   },
+   "P17-R2": {
+    "value": "receipt",
+    "result": "follows"
+   }
+  },
+  "T169": {
+   "P27-R1": {
+    "value": 88,
+    "result": "exception"
+   },
+   "P27-R2": {
+    "value": "centre",
+    "result": "differs"
+   }
+  },
+  "T170": {
+   "P04-R1": {
+    "value": "report",
+    "result": "follows"
+   },
+   "P04-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T171": {
+   "P15-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P15-R2": {
+    "value": 14,
+    "result": "follows"
+   }
+  },
+  "T172": {
+   "P02-R1": {
+    "value": 35,
+    "result": "differs"
+   },
+   "P02-R2": {
+    "value": "before",
+    "result": "follows"
+   }
+  },
+  "T173": {
+   "P12-R1": {
+    "value": 52,
+    "result": "differs"
+   },
+   "P12-R2": {
+    "value": "finance",
+    "result": "follows"
+   }
+  },
+  "T174": {
+   "P30-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P30-R2": {
+    "value": 61,
+    "result": "exception"
+   }
+  },
+  "T175": {
+   "P10-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P10-R2": {
+    "value": 20,
+    "result": "follows"
+   }
+  },
+  "T176": {
+   "P06-R1": {
+    "value": 5,
+    "result": "follows"
+   },
+   "P06-R2": {
+    "value": "original",
+    "result": "follows"
+   }
+  },
+  "T177": {
+   "P19-R1": {
+    "value": 75,
+    "result": "follows"
+   },
+   "P19-R2": {
+    "value": 24,
+    "result": "follows"
+   }
+  },
+  "T178": {
+   "P11-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P11-R2": {
+    "value": "no",
+    "result": "differs"
+   }
+  },
+  "T179": {
+   "P28-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P28-R2": {
+    "value": "email",
+    "result": "differs"
+   }
+  },
+  "T180": {
+   "P05-R1": {
+    "value": "refurbished",
+    "result": "follows"
+   },
+   "P05-R2": {
+    "value": 8,
+    "result": "differs"
+   }
+  },
+  "T181": {
+   "P08-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P08-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T182": {
+   "P22-R1": {
+    "value": 8,
+    "result": "follows"
+   },
+   "P22-R2": {
+    "value": "mailbox",
+    "result": "follows"
+   }
+  },
+  "T183": {
+   "P07-R1": {
+    "value": 12,
+    "result": "follows"
+   },
+   "P07-R2": {
+    "value": "email",
+    "result": "follows"
+   }
+  },
+  "T184": {
+   "P20-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P20-R2": {
+    "value": 120,
+    "result": "differs"
+   }
+  },
+  "T185": {
+   "P23-R1": {
+    "value": 15,
+    "result": "follows"
+   },
+   "P23-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T186": {
+   "P09-R1": {
+    "value": 275,
+    "result": "follows"
+   },
+   "P09-R2": {
+    "value": "centre",
+    "result": "follows"
+   }
+  },
+  "T187": {
+   "P16-R1": {
+    "value": 10,
+    "result": "follows"
+   },
+   "P16-R2": {
+    "value": "lead",
+    "result": "follows"
+   }
+  },
+  "T188": {
+   "P24-R1": {
+    "value": 8,
+    "result": "follows"
+   },
+   "P24-R2": {
+    "value": 12,
+    "result": "follows"
+   }
+  },
+  "T189": {
+   "P26-R1": {
+    "value": 1,
+    "result": "differs"
+   },
+   "P26-R2": {
+    "value": 4,
+    "result": "follows"
+   }
+  },
+  "T190": {
+   "P13-R1": {
+    "value": 2,
+    "result": "follows"
+   },
+   "P13-R2": {
+    "value": 1,
+    "result": "follows"
+   }
+  },
+  "T191": {
+   "P18-R1": {
+    "value": "written",
+    "result": "follows"
+   },
+   "P18-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T192": {
+   "P21-R1": {
+    "value": "purchase",
+    "result": "follows"
+   },
+   "P21-R2": {
+    "value": 7,
+    "result": "differs"
+   }
+  },
+  "T193": {
+   "P29-R1": {
+    "value": "id",
+    "result": "follows"
+   },
+   "P29-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  },
+  "T194": {
+   "P14-R1": {
+    "value": 88,
+    "result": "follows"
+   },
+   "P14-R2": {
+    "value": 0,
+    "result": "follows"
+   }
+  },
+  "T195": {
+   "P25-R1": {
+    "value": 20,
+    "result": "follows"
+   },
+   "P25-R2": {
+    "value": 260,
+    "result": "exception"
+   }
+  },
+  "T196": {
+   "P17-R1": {
+    "value": 45,
+    "result": "follows"
+   },
+   "P17-R2": {
+    "value": "statement",
+    "result": "differs"
+   }
+  },
+  "T197": {
+   "P15-R1": {
+    "value": 2,
+    "result": "differs"
+   },
+   "P15-R2": {
+    "value": 15,
+    "result": "follows"
+   }
+  },
+  "T198": {
+   "P27-R1": {
+    "value": 65,
+    "result": "follows"
+   },
+   "P27-R2": {
+    "value": "centre",
+    "result": "differs"
+   }
+  },
+  "T199": {
+   "P19-R1": {
+    "value": 75,
+    "result": "follows"
+   },
+   "P19-R2": {
+    "value": 2,
+    "result": "follows"
+   }
+  },
+  "T200": {
+   "P30-R1": {
+    "value": 1,
+    "result": "follows"
+   },
+   "P30-R2": {
+    "value": 30,
+    "result": "follows"
+   }
+  }
+ }
+}

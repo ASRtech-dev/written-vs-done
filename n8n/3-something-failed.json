@@ -1,0 +1,81 @@
+{
+  "id": "wvdSomethingBad1",
+  "name": "Written vs. Done: something failed",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Nobody has to look for errors\nWhen one of the other two workflows fails, this one says which step and why.",
+        "width": 420,
+        "height": 200
+      },
+      "id": "note--460",
+      "name": "Note -460",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -460,
+        -240
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "when-a-workflow-fails",
+      "name": "When a workflow fails",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        -440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "written-vs-done@fernway.example",
+        "toEmail": "operations@fernway.example",
+        "subject": "={{ $json.workflow.name }} failed",
+        "emailFormat": "text",
+        "text": "=Step: {{ $json.execution?.lastNodeExecuted || 'start' }}\nReason: {{ $json.execution?.error?.message || $json.trigger?.error?.message }}\nOpen: {{ $json.execution?.url || 'no link' }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "tell-operations",
+      "name": "Tell operations",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        -180,
+        0
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "wvdMailbox000001",
+          "name": "Demo mailbox (Mailpit)"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    }
+  ],
+  "connections": {
+    "When a workflow fails": {
+      "main": [
+        [
+          {
+            "node": "Tell operations",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin"
+  },
+  "pinData": {},
+  "tags": []
+}

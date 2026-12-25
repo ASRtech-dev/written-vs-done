@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Written vs. Done</title>
+<meta name="description" content="A demo that finds procedures which no longer match the work, shows both sentences side by side and lets a person decide who is right.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Written vs. Done">
+<meta property="og:description" content="The procedure says one thing. The team does another. A tool that finds the gap and asks a person who is right.">
+<meta property="og:url" content="https://asrtech-dev.github.io/written-vs-done/">
+<meta property="og:image" content="https://asrtech-dev.github.io/written-vs-done/media/social.png">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2300a86b' d='M0 0h16v32H0z'/%3E%3Cpath fill='%23ff9db7' d='M16 0h16v32H16z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band top">
+  <div>
+    <h1><span>The procedure says one thing.</span> <span>The team does another.</span></h1>
+    <p>I compared 30 procedures of a fictional phone insurer with 200 closed tickets. Here is where they no longer match. The tool finds the gap; <strong>you decide who is right.</strong></p>
+  </div>
+  <p class="who">Built by <a href="https://www.atramsystems.com">Alejandro Sánchez Ramírez</a><br><a href="https://github.com/ASRtech-dev/written-vs-done">Code on GitHub</a></p>
+</header>
+
+<main>
+  <section class="desk" aria-label="Findings">
+    <nav class="list" aria-label="All findings">
+      <p id="progress" role="status"></p>
+      <ul id="list"></ul>
+      <button id="reset" type="button" class="plain" hidden>Start again</button>
+    </nav>
+    <article id="case" aria-live="polite" tabindex="-1"><p class="wait">Loading the findings…</p></article>
+  </section>
+
+  <section class="band" id="measured">
+    <h2>How often is it right?</h2>
+    <p class="lead">The tickets hide 25 mismatches that were planted before the first run. There are also 10 traps: cases that look wrong but are allowed exceptions.</p>
+    <div id="scores"></div>
+    <div id="mistakes"></div>
+  </section>
+
+  <section class="band pink" id="how">
+    <h2>Who does what</h2>
+    <ol class="steps">
+      <li><strong>AI reads.</strong> It reports what each note says was done and copies the words that prove it. A made-up quote is thrown away.</li>
+      <li><strong>Code compares.</strong> Dates, amounts and limits are worked out in Python. Nobody asks the model whether something is right.</li>
+      <li><strong>SQL finds the pattern.</strong> Most of the team works differently: the document is probably old. Only one person does: somebody probably needs help.</li>
+      <li><strong>A person decides.</strong> Nothing changes without a name next to the decision.</li>
+      <li><strong>n8n does the rest.</strong> It asks the owner once a week and tells the team about the new version.</li>
+    </ol>
+  </section>
+
+  <section class="band" id="limits">
+    <h2>What this does not prove</h2>
+    <ul class="limits">
+      <li>The company, the tickets and the mistakes are invented. I made them with an AI assistant (Claude), the same one that helped me write the code. Real tickets are messier.</li>
+      <li>Every procedure lists its own rules with a number or a choice. Rules such as “be friendly” cannot be checked this way.</li>
+      <li>The tool says “probably”. An old document and a bad habit can look the same from outside.</li>
+    </ul>
+  </section>
+</main>
+<footer class="band">Fictional data. No cookies and no tracking: your decisions stay in this browser.</footer>
+<script src="app.js"></script>
+</body>
+</html>

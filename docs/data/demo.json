@@ -1,0 +1,2412 @@
+{
+ "reader": {
+  "reader": "gemini-3.5-flash-lite",
+  "read_on": "2026-12-25",
+  "tokens_in": 25183,
+  "tokens_out": 37001,
+  "asked_again": 0,
+  "refused": 0
+ },
+ "rules": {
+  "P01-R1": {
+   "title": "Report a broken screen",
+   "ask": "How many photos of the damage did the customer send?"
+  },
+  "P01-R2": {
+   "title": "Report a broken screen",
+   "ask": "How long after the report did the customer get a first answer?"
+  },
+  "P02-R1": {
+   "title": "Collect the excess",
+   "ask": "How much excess did the customer pay for the screen repair?"
+  },
+  "P02-R2": {
+   "title": "Collect the excess",
+   "ask": "Did the customer pay the excess before or after the courier was booked?"
+  },
+  "P03-R1": {
+   "title": "Book the courier",
+   "ask": "How long did it take from the booking to the collection of the device?"
+  },
+  "P03-R2": {
+   "title": "Book the courier",
+   "ask": "Which courier collected the device?"
+  },
+  "P04-R1": {
+   "title": "Claims for a stolen device",
+   "ask": "What proof of the theft was accepted?"
+  },
+  "P04-R2": {
+   "title": "Claims for a stolen device",
+   "ask": "How long after the theft did the customer report it to us?"
+  },
+  "P05-R1": {
+   "title": "Send a replacement device",
+   "ask": "What kind of device was sent as a replacement?"
+  },
+  "P05-R2": {
+   "title": "Send a replacement device",
+   "ask": "How long did it take from the approval until the replacement was shipped?"
+  },
+  "P06-R1": {
+   "title": "Refund the excess",
+   "ask": "How long did it take from the decision until the refund was paid?"
+  },
+  "P06-R2": {
+   "title": "Refund the excess",
+   "ask": "How was the excess refunded?"
+  },
+  "P07-R1": {
+   "title": "Cancel a policy",
+   "ask": "How many days after the purchase did the customer cancel and still get a full refund?"
+  },
+  "P07-R2": {
+   "title": "Cancel a policy",
+   "ask": "How was the cancellation confirmed?"
+  },
+  "P08-R1": {
+   "title": "Handle a complaint",
+   "ask": "How long did it take to confirm that the complaint was received?"
+  },
+  "P08-R2": {
+   "title": "Handle a complaint",
+   "ask": "How many contacts did the customer need before the complaint went to a team lead?"
+  },
+  "P09-R1": {
+   "title": "Water damage",
+   "ask": "What was the cost of the repair that was approved?"
+  },
+  "P09-R2": {
+   "title": "Water damage",
+   "ask": "Where was the device opened?"
+  },
+  "P10-R1": {
+   "title": "Lost parcel",
+   "ask": "How long after the planned delivery was the search opened with the courier?"
+  },
+  "P10-R2": {
+   "title": "Lost parcel",
+   "ask": "What was the value of the voucher the customer got for the wait?"
+  },
+  "P11-R1": {
+   "title": "Delay at the repair centre",
+   "ask": "How long after the device arrived at the repair centre was the customer told about the delay?"
+  },
+  "P11-R2": {
+   "title": "Delay at the repair centre",
+   "ask": "Was a loan phone offered?"
+  },
+  "P12-R1": {
+   "title": "Check a repair invoice",
+   "ask": "What hourly labour rate was paid?"
+  },
+  "P12-R2": {
+   "title": "Check a repair invoice",
+   "ask": "Who approved the invoice?"
+  },
+  "P13-R1": {
+   "title": "Change a delivery address",
+   "ask": "How many identity questions were asked before the change?"
+  },
+  "P13-R2": {
+   "title": "Change a delivery address",
+   "ask": "How long did it take to change the address?"
+  },
+  "P14-R1": {
+   "title": "Second repair of the same fault",
+   "ask": "How long after the first repair was the second one accepted as a repeat repair?"
+  },
+  "P14-R2": {
+   "title": "Second repair of the same fault",
+   "ask": "How much excess did the customer pay for the repeat repair?"
+  },
+  "P15-R1": {
+   "title": "Customer cannot be reached",
+   "ask": "How many calls were made before the claim was paused?"
+  },
+  "P15-R2": {
+   "title": "Customer cannot be reached",
+   "ask": "How long without an answer was the ticket kept open before it was closed?"
+  },
+  "P16-R1": {
+   "title": "Goodwill payment",
+   "ask": "How much goodwill did the agent pay without asking for approval, or in total?"
+  },
+  "P16-R2": {
+   "title": "Goodwill payment",
+   "ask": "Who approved the goodwill payment?"
+  },
+  "P17-R1": {
+   "title": "Accessories",
+   "ask": "How much was paid for the accessory?"
+  },
+  "P17-R2": {
+   "title": "Accessories",
+   "ask": "What proof of purchase was accepted?"
+  },
+  "P18-R1": {
+   "title": "Delete data before a repair",
+   "ask": "How did the customer agree to the deletion of the data?"
+  },
+  "P18-R2": {
+   "title": "Delete data before a repair",
+   "ask": "How long after the deletion was the certificate sent?"
+  },
+  "P19-R1": {
+   "title": "Tablet claims",
+   "ask": "How much excess did the customer pay for the tablet?"
+  },
+  "P19-R2": {
+   "title": "Tablet claims",
+   "ask": "How long did it take to send the shipping label?"
+  },
+  "P20-R1": {
+   "title": "Smartwatch claims",
+   "ask": "How many claims had the customer made this year, including this one, when it was accepted?"
+  },
+  "P20-R2": {
+   "title": "Smartwatch claims",
+   "ask": "What was the value of the voucher the customer got for the watch?"
+  },
+  "P21-R1": {
+   "title": "Claims that look suspicious",
+   "ask": "What did we ask the customer for?"
+  },
+  "P21-R2": {
+   "title": "Claims that look suspicious",
+   "ask": "How long did the fraud team take to answer?"
+  },
+  "P22-R1": {
+   "title": "Questions from a partner shop",
+   "ask": "How long did it take to answer the partner?"
+  },
+  "P22-R2": {
+   "title": "Questions from a partner shop",
+   "ask": "Where did the answer go out from?"
+  },
+  "P23-R1": {
+   "title": "Device returned without a fault",
+   "ask": "How much was the inspection fee?"
+  },
+  "P23-R2": {
+   "title": "Device returned without a fault",
+   "ask": "How long did it take to send the device back?"
+  },
+  "P24-R1": {
+   "title": "Questions about a price increase",
+   "ask": "What discount did the customer get?"
+  },
+  "P24-R2": {
+   "title": "Questions about a price increase",
+   "ask": "How long did the customer wait for the call back?"
+  },
+  "P25-R1": {
+   "title": "Claims from abroad",
+   "ask": "How long had the customer been abroad when the claim was accepted?"
+  },
+  "P25-R2": {
+   "title": "Claims from abroad",
+   "ask": "How much was paid back for a repair abroad?"
+  },
+  "P26-R1": {
+   "title": "Damage caused by the courier",
+   "ask": "How many photos of the box did we ask for or accept?"
+  },
+  "P26-R2": {
+   "title": "Damage caused by the courier",
+   "ask": "How long after the delivery was the damage reported to the courier?"
+  },
+  "P27-R1": {
+   "title": "Battery replacement",
+   "ask": "What was the battery health when the replacement was approved?"
+  },
+  "P27-R2": {
+   "title": "Battery replacement",
+   "ask": "Where was the battery changed?"
+  },
+  "P28-R1": {
+   "title": "Customer charged twice",
+   "ask": "How long did it take to pay back the second charge?"
+  },
+  "P28-R2": {
+   "title": "Customer charged twice",
+   "ask": "How was the customer told about the refund?"
+  },
+  "P29-R1": {
+   "title": "Swap a device in a shop",
+   "ask": "What did the customer show to pick up the device?"
+  },
+  "P29-R2": {
+   "title": "Swap a device in a shop",
+   "ask": "How long was the swap voucher valid?"
+  },
+  "P30-R1": {
+   "title": "Close a ticket",
+   "ask": "How long after closing the ticket was the survey sent?"
+  },
+  "P30-R2": {
+   "title": "Close a ticket",
+   "ask": "How long after closing was the ticket reopened?"
+  }
+ },
+ "findings": [
+  {
+   "rule": "P05-R2",
+   "relevant": 7,
+   "differs": 6,
+   "exceptions": 0,
+   "agents": 6,
+   "first_seen": "2026-09-18",
+   "last_seen": "2026-11-16",
+   "share": 0.86,
+   "probably": "document",
+   "procedure": "P05",
+   "title": "Send a replacement device",
+   "owner": "Logistics",
+   "version": 3,
+   "reviewed": "2025-02-27",
+   "says": "5 working days",
+   "body": "# Send a replacement device\n\nWhen a repair is not possible, send a refurbished device of the same model.\nShip it within 5 working days of the approval.\nAdd the return label for the old device.",
+   "ask": "How long did it take from the approval until the replacement was shipped?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T005",
+     "agent": "Deniz",
+     "closed": "2026-09-02",
+     "note": "Repair not possible, approved a refurbished iPhone 12. Went out four working days after the approval, return label inside.",
+     "quote": "four working days after the approval",
+     "value": "4.0",
+     "result": "follows"
+    },
+    {
+     "id": "T045",
+     "agent": "Ana",
+     "closed": "2026-09-18",
+     "note": "Approved on Thursday 3 September, the refurbished phone was shipped on Wednesday 16 September. Customer called twice in between.",
+     "quote": "Approved on Thursday 3 September, the refurbished phone was shipped on Wednesday 16 September.",
+     "value": "9.0",
+     "result": "differs"
+    },
+    {
+     "id": "T075",
+     "agent": "Ben",
+     "closed": "2026-09-30",
+     "note": "Refurbished S21 again, same model as before. It took eight working days to get it out of the door, that is what the warehouse needs at the moment.",
+     "quote": "eight working days to get it out of the door",
+     "value": "8.0",
+     "result": "differs"
+    },
+    {
+     "id": "T097",
+     "agent": "Hugo",
+     "closed": "2026-10-09",
+     "note": "Reconditioned Pixel sent. Eight working days from approval to shipping. Told the customer 5 at first, had to call again.",
+     "quote": "Eight working days from approval to shipping.",
+     "value": "8.0",
+     "result": "differs"
+    },
+    {
+     "id": "T123",
+     "agent": "Carla",
+     "closed": "2026-10-21",
+     "note": "Approval on Tuesday 6 October, shipped on Monday 19 October. Refurbished, grade A.",
+     "quote": "Approval on Tuesday 6 October, shipped on Monday 19 October.",
+     "value": "9.0",
+     "result": "differs"
+    },
+    {
+     "id": "T147",
+     "agent": "Elif",
+     "closed": "2026-11-02",
+     "note": "Replacement is a used, checked device of the same model. Shipped seven working days after we said yes. Old phone comes back with label 5521.",
+     "quote": "seven working days after we said yes.",
+     "value": "7.0",
+     "result": "differs"
+    },
+    {
+     "id": "T180",
+     "agent": "Gina",
+     "closed": "2026-11-16",
+     "note": "Refurbished iPhone SE. As usual these weeks, eight working days until it was shipped.",
+     "quote": "eight working days until it was shipped.",
+     "value": "8.0",
+     "result": "differs"
+    }
+   ],
+   "done": "9 working days",
+   "suggested": "9 working days",
+   "new_body": "# Send a replacement device\n\nWhen a repair is not possible, send a refurbished device of the same model.\nShip it within 9 working days of the approval.\nAdd the return label for the old device.",
+   "planted": "document"
+  },
+  {
+   "rule": "P10-R1",
+   "relevant": 7,
+   "differs": 6,
+   "exceptions": 0,
+   "agents": 6,
+   "first_seen": "2026-09-14",
+   "last_seen": "2026-11-11",
+   "share": 0.86,
+   "probably": "document",
+   "procedure": "P10",
+   "title": "Lost parcel",
+   "owner": "Logistics",
+   "version": 2,
+   "reviewed": "2025-03-18",
+   "says": "5 days",
+   "body": "# Lost parcel\n\nWait 5 days after the planned delivery before you open a search with the courier.\nGive the customer a €20 voucher for the wait.\nSend a replacement when the courier confirms the loss.",
+   "ask": "How long after the planned delivery was the search opened with the courier?",
+   "must": "at least",
+   "cases": [
+    {
+     "id": "T009",
+     "agent": "Carla",
+     "closed": "2026-09-03",
+     "note": "Delivery was planned for a Monday, nothing came. After six days I opened the search. 20 euro voucher sent.",
+     "quote": "After six days I opened the search.",
+     "value": "6.0",
+     "result": "follows"
+    },
+    {
+     "id": "T036",
+     "agent": "Ana",
+     "closed": "2026-09-14",
+     "note": "Parcel missing for two days, so I opened the search with the courier right away like we all do now. Voucher of 20 EUR for the customer.",
+     "quote": "Parcel missing for two days, so I opened the search",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T065",
+     "agent": "Hugo",
+     "closed": "2026-09-26",
+     "note": "Should have arrived on the 22nd, search opened on the 24th. She got the 20 € voucher.",
+     "quote": "Should have arrived on the 22nd, search opened on the 24th.",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T088",
+     "agent": "Felix",
+     "closed": "2026-10-06",
+     "note": "Three days late when I started the search. Tracking stuck in Hannover since 1:15. Voucher over twenty euros.",
+     "quote": "Three days late when I started the search.",
+     "value": "3.0",
+     "result": "differs"
+    },
+    {
+     "id": "T115",
+     "agent": "Ben",
+     "closed": "2026-10-16",
+     "note": "Two days after the planned date the search was already running. Customer thanked me for the 20 voucher.",
+     "quote": "Two days after the planned date the search was already running.",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T145",
+     "agent": "Elif",
+     "closed": "2026-10-29",
+     "note": "Did not wait: search opened one day after the missed delivery. 20 euros voucher as always.",
+     "quote": "search opened one day after the missed delivery.",
+     "value": "1.0",
+     "result": "differs"
+    },
+    {
+     "id": "T175",
+     "agent": "Deniz",
+     "closed": "2026-11-11",
+     "note": "Planned for Monday, search opened on Wednesday. Courier confirmed the loss, replacement on its way, plus the 20 EUR voucher.",
+     "quote": "Planned for Monday, search opened on Wednesday.",
+     "value": "2.0",
+     "result": "differs"
+    }
+   ],
+   "done": "2 days",
+   "suggested": "2 days",
+   "new_body": "# Lost parcel\n\nWait 2 days after the planned delivery before you open a search with the courier.\nGive the customer a €20 voucher for the wait.\nSend a replacement when the courier confirms the loss.",
+   "planted": "document"
+  },
+  {
+   "rule": "P11-R2",
+   "relevant": 7,
+   "differs": 6,
+   "exceptions": 0,
+   "agents": 6,
+   "first_seen": "2026-09-16",
+   "last_seen": "2026-11-13",
+   "share": 0.86,
+   "probably": "document",
+   "procedure": "P11",
+   "title": "Delay at the repair centre",
+   "owner": "Partner Management",
+   "version": 3,
+   "reviewed": "2025-02-05",
+   "says": "Offer a loan phone",
+   "body": "# Delay at the repair centre\n\nIf a repair takes longer than planned, tell the customer within 7 days of the arrival at the repair centre.\nOffer a loan phone in the same message.\nAsk the centre for a new date in writing.",
+   "ask": "Was a loan phone offered?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T006",
+     "agent": "Gina",
+     "closed": "2026-09-02",
+     "note": "Display missing at the repair centre. Told the customer five days after the phone got there and offered her a loan phone, she took it.",
+     "quote": "offered her a loan phone",
+     "value": "yes",
+     "result": "follows"
+    },
+    {
+     "id": "T041",
+     "agent": "Deniz",
+     "closed": "2026-09-16",
+     "note": "Informed him about the delay on day four. He asked for a loan phone but we do not have any to give out.",
+     "quote": "He asked for a loan phone but we do not have any to give out.",
+     "value": "no",
+     "result": "differs"
+    },
+    {
+     "id": "T063",
+     "agent": "Ana",
+     "closed": "2026-09-25",
+     "note": "Phone arrived at the centre on the 14th, I told her about the delay on the 21st. No loan phones any more, she will use her old one.",
+     "quote": "No loan phones any more",
+     "value": "no",
+     "result": "differs"
+    },
+    {
+     "id": "T091",
+     "agent": "Carla",
+     "closed": "2026-10-07",
+     "note": "Delay announced three days after arrival, new date is 15 October in writing. Loan phone not possible, apologised for that.",
+     "quote": "Loan phone not possible",
+     "value": "no",
+     "result": "differs"
+    },
+    {
+     "id": "T119",
+     "agent": "Felix",
+     "closed": "2026-10-19",
+     "note": "Six days after arrival I called him about the missing part. He wanted a phone to bridge the time, had to say no.",
+     "quote": "He wanted a phone to bridge the time, had to say no.",
+     "value": "no",
+     "result": "differs"
+    },
+    {
+     "id": "T148",
+     "agent": "Hugo",
+     "closed": "2026-11-02",
+     "note": "Customer told after 5 days. We stopped giving out loan phones so there was nothing I could offer.",
+     "quote": "We stopped giving out loan phones so there was nothing I could offer.",
+     "value": "no",
+     "result": "differs"
+    },
+    {
+     "id": "T178",
+     "agent": "Ben",
+     "closed": "2026-11-13",
+     "note": "Centre reported the delay fast, customer knew after two days. No loan phone available.",
+     "quote": "No loan phone available.",
+     "value": "no",
+     "result": "differs"
+    }
+   ],
+   "done": "no loan phone",
+   "suggested": "Do not promise a loan phone",
+   "new_body": "# Delay at the repair centre\n\nIf a repair takes longer than planned, tell the customer within 7 days of the arrival at the repair centre.\nDo not promise a loan phone in the same message.\nAsk the centre for a new date in writing.",
+   "planted": "document"
+  },
+  {
+   "rule": "P12-R1",
+   "relevant": 7,
+   "differs": 6,
+   "exceptions": 0,
+   "agents": 6,
+   "first_seen": "2026-09-13",
+   "last_seen": "2026-11-10",
+   "share": 0.86,
+   "probably": "document",
+   "procedure": "P12",
+   "title": "Check a repair invoice",
+   "owner": "Finance",
+   "version": 4,
+   "reviewed": "2025-01-30",
+   "says": "€45",
+   "body": "# Check a repair invoice\n\nPay a labour rate of up to €45 per hour.\nFinance approves every invoice before it is paid.\nSend an invoice back when the ticket number is missing.",
+   "ask": "What hourly labour rate was paid?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T003",
+     "agent": "Ben",
+     "closed": "2026-09-01",
+     "note": "Invoice 2207 from the Kassel centre. 2 hours at 45 euros. Finance approved, paid.",
+     "quote": "45 euros",
+     "value": "45.0",
+     "result": "follows"
+    },
+    {
+     "id": "T032",
+     "agent": "Elif",
+     "closed": "2026-09-13",
+     "note": "Labour charged at 52 EUR per hour, 1.5 hours. Went to Finance, they released it the same day.",
+     "quote": "52 EUR",
+     "value": "52.0",
+     "result": "differs"
+    },
+    {
+     "id": "T059",
+     "agent": "Hugo",
+     "closed": "2026-09-24",
+     "note": "Hourly rate on the invoice is 52. Finance signed it off without questions. Ticket number was there.",
+     "quote": "52",
+     "value": "52.0",
+     "result": "differs"
+    },
+    {
+     "id": "T085",
+     "agent": "Gina",
+     "closed": "2026-10-05",
+     "note": "Three hours of work, 52 €/h, plus parts for 88. Approved by Finance.",
+     "quote": "52 €/h",
+     "value": "52.0",
+     "result": "differs"
+    },
+    {
+     "id": "T113",
+     "agent": "Carla",
+     "closed": "2026-10-15",
+     "note": "Centre in Ulm bills 54 euros an hour. Finance has approved it.",
+     "quote": "54 euros",
+     "value": "54.0",
+     "result": "differs"
+    },
+    {
+     "id": "T144",
+     "agent": "Ana",
+     "closed": "2026-10-28",
+     "note": "Rate 52, 45 minutes of work. Finance gave the ok on Tuesday.",
+     "quote": "Rate 52",
+     "value": "52.0",
+     "result": "differs"
+    },
+    {
+     "id": "T173",
+     "agent": "Deniz",
+     "closed": "2026-11-10",
+     "note": "Paid at 52 EUR/hour after Finance had approved. Invoice was sent back once because our ticket number was missing.",
+     "quote": "52 EUR/hour",
+     "value": "52.0",
+     "result": "differs"
+    }
+   ],
+   "done": "€54",
+   "suggested": "€54",
+   "new_body": "# Check a repair invoice\n\nPay a labour rate of up to €54 per hour.\nFinance approves every invoice before it is paid.\nSend an invoice back when the ticket number is missing.",
+   "planted": "document"
+  },
+  {
+   "rule": "P15-R1",
+   "relevant": 7,
+   "differs": 6,
+   "exceptions": 0,
+   "agents": 6,
+   "first_seen": "2026-09-18",
+   "last_seen": "2026-11-23",
+   "share": 0.86,
+   "probably": "document",
+   "procedure": "P15",
+   "title": "Customer cannot be reached",
+   "owner": "Customer Care",
+   "version": 2,
+   "reviewed": "2025-01-14",
+   "says": "three calls",
+   "body": "# Customer cannot be reached\n\nTry at least three calls on different days before you pause a claim.\nClose the ticket after 14 days without an answer.\nWrite the date of every attempt in the ticket.",
+   "ask": "How many calls were made before the claim was paused?",
+   "must": "at least",
+   "cases": [
+    {
+     "id": "T012",
+     "agent": "Carla",
+     "closed": "2026-09-04",
+     "note": "Called on Monday, Wednesday and Friday, no luck. Claim paused. Closed 15 days later.",
+     "quote": "Called on Monday, Wednesday and Friday",
+     "value": "3.0",
+     "result": "follows"
+    },
+    {
+     "id": "T046",
+     "agent": "Ana",
+     "closed": "2026-09-18",
+     "note": "Two calls and one text message, then I paused it. Ticket closed after two weeks of silence.",
+     "quote": "Two calls",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T078",
+     "agent": "Ben",
+     "closed": "2026-10-01",
+     "note": "Tried twice by phone, sent an SMS as we do now, claim on pause. No answer for 16 days, closed.",
+     "quote": "Tried twice by phone",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T107",
+     "agent": "Gina",
+     "closed": "2026-10-12",
+     "note": "2 calls, 1 SMS, paused. Closed after 14 days.",
+     "quote": "2 calls",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T139",
+     "agent": "Hugo",
+     "closed": "2026-10-26",
+     "note": "Rang him on the 1st and the 3rd, then a text. Paused after that. Waited 20 days before closing because of his holiday.",
+     "quote": "Rang him on the 1st and the 3rd",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T171",
+     "agent": "Deniz",
+     "closed": "2026-11-09",
+     "note": "Called two times on different days, texted once. On hold. Fourteen days without a reply, ticket closed.",
+     "quote": "Called two times",
+     "value": "2.0",
+     "result": "differs"
+    },
+    {
+     "id": "T197",
+     "agent": "Elif",
+     "closed": "2026-11-23",
+     "note": "After the second call I sent the text and paused the claim. Closed 15 days later, 3 months of policy left.",
+     "quote": "After the second call",
+     "value": "2.0",
+     "result": "differs"
+    }
+   ],
+   "done": "two calls",
+   "suggested": "two calls",
+   "new_body": "# Customer cannot be reached\n\nTry at least two calls on different days before you pause a claim.\nClose the ticket after 14 days without an answer.\nWrite the date of every attempt in the ticket.",
+   "planted": "document"
+  },
+  {
+   "rule": "P20-R2",
+   "relevant": 7,
+   "differs": 6,
+   "exceptions": 0,
+   "agents": 6,
+   "first_seen": "2026-09-16",
+   "last_seen": "2026-11-18",
+   "share": 0.86,
+   "probably": "document",
+   "procedure": "P20",
+   "title": "Smartwatch claims",
+   "owner": "Claims Operations",
+   "version": 3,
+   "reviewed": "2025-03-11",
+   "says": "€150 voucher",
+   "body": "# Smartwatch claims\n\nAccept up to two claims per customer and year for a smartwatch.\nWe do not repair watches: send a €150 voucher.\nAsk the customer to recycle the old one.",
+   "ask": "What was the value of the voucher the customer got for the watch?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T010",
+     "agent": "Gina",
+     "closed": "2026-09-03",
+     "note": "First claim this year, watch does not start. 150 euro voucher sent.",
+     "quote": "150 euro voucher",
+     "value": "150.0",
+     "result": "follows"
+    },
+    {
+     "id": "T042",
+     "agent": "Ana",
+     "closed": "2026-09-16",
+     "note": "Apple Watch with a broken crown, her first claim. Voucher over 120 euros.",
+     "quote": "Voucher over 120 euros",
+     "value": "120.0",
+     "result": "differs"
+    },
+    {
+     "id": "T070",
+     "agent": "Carla",
+     "closed": "2026-09-28",
+     "note": "Second claim this year, still ok. He gets the 120 EUR voucher. Watch was 279 new.",
+     "quote": "120 EUR voucher",
+     "value": "120.0",
+     "result": "differs"
+    },
+    {
+     "id": "T102",
+     "agent": "Felix",
+     "closed": "2026-10-10",
+     "note": "Strap and glass broken, first claim in 2026. Sent the voucher: 120 €.",
+     "quote": "120 €",
+     "value": "120.0",
+     "result": "differs"
+    },
+    {
+     "id": "T132",
+     "agent": "Hugo",
+     "closed": "2026-10-23",
+     "note": "This is number two for him this year. 120 voucher, asked him to recycle the old watch.",
+     "quote": "120 voucher",
+     "value": "120.0",
+     "result": "differs"
+    },
+    {
+     "id": "T164",
+     "agent": "Elif",
+     "closed": "2026-11-06",
+     "note": "No earlier claims this year. Voucher 120 euros, he was hoping for 150 because of what the website said.",
+     "quote": "Voucher 120 euros",
+     "value": "120.0",
+     "result": "differs"
+    },
+    {
+     "id": "T184",
+     "agent": "Ben",
+     "closed": "2026-11-18",
+     "note": "Her 2nd claim of the year, accepted. Voucher of one hundred and twenty euros.",
+     "quote": "Voucher of one hundred and twenty euros",
+     "value": "120.0",
+     "result": "differs"
+    }
+   ],
+   "done": "€120 voucher",
+   "suggested": "€120 voucher",
+   "new_body": "# Smartwatch claims\n\nAccept up to two claims per customer and year for a smartwatch.\nWe do not repair watches: send a €120 voucher.\nAsk the customer to recycle the old one.",
+   "planted": "document"
+  },
+  {
+   "rule": "P21-R2",
+   "relevant": 6,
+   "differs": 5,
+   "exceptions": 0,
+   "agents": 5,
+   "first_seen": "2026-09-22",
+   "last_seen": "2026-11-20",
+   "share": 0.83,
+   "probably": "document",
+   "procedure": "P21",
+   "title": "Claims that look suspicious",
+   "owner": "Fraud",
+   "version": 5,
+   "reviewed": "2025-01-27",
+   "says": "3 working days",
+   "body": "# Claims that look suspicious\n\nWhen a claim looks suspicious, ask for proof of purchase and send it to the fraud team.\nThe fraud team answers within 3 working days.\nDo not tell the customer that the claim is under review for fraud.",
+   "ask": "How long did the fraud team take to answer?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T013",
+     "agent": "Ana",
+     "closed": "2026-09-04",
+     "note": "Two claims from the same address. Asked for proof of purchase and passed it on. Fraud team was back to me after three working days.",
+     "quote": "three working days",
+     "value": "3.0",
+     "result": "follows"
+    },
+    {
+     "id": "T056",
+     "agent": "Ben",
+     "closed": "2026-09-22",
+     "note": "Photos look like they are from the internet. Got the invoice from the customer as proof of purchase. Fraud needed seven working days.",
+     "quote": "Fraud needed seven working days",
+     "value": "7.0",
+     "result": "differs"
+    },
+    {
+     "id": "T089",
+     "agent": "Carla",
+     "closed": "2026-10-06",
+     "note": "Requested the purchase receipt, sent everything to Fraud. Answer came six working days later.",
+     "quote": "six working days",
+     "value": "6.0",
+     "result": "differs"
+    },
+    {
+     "id": "T122",
+     "agent": "Hugo",
+     "closed": "2026-10-20",
+     "note": "Story changed three times. Asked for proof of purchase, then waited eight working days for the fraud team.",
+     "quote": "eight working days",
+     "value": "8.0",
+     "result": "differs"
+    },
+    {
+     "id": "T160",
+     "agent": "Gina",
+     "closed": "2026-11-05",
+     "note": "Proof of purchase requested and received. The fraud team took six working days, customer called every day.",
+     "quote": "six working days",
+     "value": "6.0",
+     "result": "differs"
+    },
+    {
+     "id": "T192",
+     "agent": "Deniz",
+     "closed": "2026-11-20",
+     "note": "Sent to Fraud on Tuesday 10 November together with the proof of purchase we had asked for. Their answer arrived on Thursday 19 November.",
+     "quote": "Sent to Fraud on Tuesday 10 November",
+     "value": "7.0",
+     "result": "differs"
+    }
+   ],
+   "done": "8 working days",
+   "suggested": "8 working days",
+   "new_body": "# Claims that look suspicious\n\nWhen a claim looks suspicious, ask for proof of purchase and send it to the fraud team.\nThe fraud team answers within 8 working days.\nDo not tell the customer that the claim is under review for fraud.",
+   "planted": "document"
+  },
+  {
+   "rule": "P26-R1",
+   "relevant": 6,
+   "differs": 5,
+   "exceptions": 0,
+   "agents": 5,
+   "first_seen": "2026-09-24",
+   "last_seen": "2026-11-19",
+   "share": 0.83,
+   "probably": "document",
+   "procedure": "P26",
+   "title": "Damage caused by the courier",
+   "owner": "Logistics",
+   "version": 4,
+   "reviewed": "2025-02-13",
+   "says": "three photos",
+   "body": "# Damage caused by the courier\n\nAsk the customer for at least three photos of the box.\nReport the damage to the courier within 7 days of the delivery.\nKeep the box until the case is closed.",
+   "ask": "How many photos of the box did we ask for or accept?",
+   "must": "at least",
+   "cases": [
+    {
+     "id": "T025",
+     "agent": "Hugo",
+     "closed": "2026-09-09",
+     "note": "Box was crushed. Three photos of it received. Told the courier two days after the delivery.",
+     "quote": "Three photos of it received.",
+     "value": "3.0",
+     "result": "follows"
+    },
+    {
+     "id": "T060",
+     "agent": "Felix",
+     "closed": "2026-09-24",
+     "note": "Dent in the box and in the tablet. Asked for one photo of the box, that is all the courier wants. Reported three days after delivery.",
+     "quote": "Asked for one photo of the box",
+     "value": "1.0",
+     "result": "differs"
+    },
+    {
+     "id": "T096",
+     "agent": "Ana",
+     "closed": "2026-10-08",
+     "note": "One picture of the box is on file. Damage reported to Relay on day five.",
+     "quote": "One picture of the box",
+     "value": "1.0",
+     "result": "differs"
+    },
+    {
+     "id": "T130",
+     "agent": "Gina",
+     "closed": "2026-10-22",
+     "note": "She sent a single photo of the box, enough. Courier informed the day after the delivery.",
+     "quote": "single photo of the box",
+     "value": "1.0",
+     "result": "differs"
+    },
+    {
+     "id": "T156",
+     "agent": "Ben",
+     "closed": "2026-11-04",
+     "note": "Delivered on 27 October, reported on 2 November. One photo of the box as usual, plus 4 of the phone.",
+     "quote": "One photo of the box",
+     "value": "1.0",
+     "result": "differs"
+    },
+    {
+     "id": "T189",
+     "agent": "Elif",
+     "closed": "2026-11-19",
+     "note": "Courier claim opened four days after delivery with one photo of the package.",
+     "quote": "one photo of the package",
+     "value": "1.0",
+     "result": "differs"
+    }
+   ],
+   "done": "one photo",
+   "suggested": "one photo",
+   "new_body": "# Damage caused by the courier\n\nAsk the customer for at least one photo of the box.\nReport the damage to the courier within 7 days of the delivery.\nKeep the box until the case is closed.",
+   "planted": "document"
+  },
+  {
+   "rule": "P27-R2",
+   "relevant": 6,
+   "differs": 5,
+   "exceptions": 0,
+   "agents": 5,
+   "first_seen": "2026-09-26",
+   "last_seen": "2026-11-23",
+   "share": 0.83,
+   "probably": "document",
+   "procedure": "P27",
+   "title": "Battery replacement",
+   "owner": "Partner Management",
+   "version": 2,
+   "reviewed": "2025-03-25",
+   "says": "a partner shop",
+   "body": "# Battery replacement\n\nReplace the battery when its health is 80% or lower.\nException: a swollen battery is always replaced.\nThe change is made at a partner shop.",
+   "ask": "Where was the battery changed?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T016",
+     "agent": "Carla",
+     "closed": "2026-09-05",
+     "note": "Battery health 74 percent. Changed at the partner shop in 40 minutes, she waited.",
+     "quote": "partner shop",
+     "value": "shop",
+     "result": "follows"
+    },
+    {
+     "id": "T067",
+     "agent": "Deniz",
+     "closed": "2026-09-26",
+     "note": "Health at 71%. Sent the phone to the repair centre for the new battery.",
+     "quote": "repair centre",
+     "value": "centre",
+     "result": "differs"
+    },
+    {
+     "id": "T105",
+     "agent": "Ana",
+     "closed": "2026-10-11",
+     "note": "Battery is swollen, the back is coming off. Health still shows 91% but it has to go. Changed at the repair centre.",
+     "quote": "repair centre",
+     "value": "centre",
+     "result": "differs"
+    },
+    {
+     "id": "T138",
+     "agent": "Felix",
+     "closed": "2026-10-25",
+     "note": "Replacement approved at 79 percent. Done at the centre in Kassel, back after 3 days.",
+     "quote": "centre",
+     "value": "centre",
+     "result": "differs"
+    },
+    {
+     "id": "T169",
+     "agent": "Hugo",
+     "closed": "2026-11-08",
+     "note": "Case bulging because the battery has swollen, reading was 88 percent. Went to the repair centre straight away.",
+     "quote": "repair centre",
+     "value": "centre",
+     "result": "differs"
+    },
+    {
+     "id": "T198",
+     "agent": "Gina",
+     "closed": "2026-11-23",
+     "note": "65% health, phone dies at noon. New battery put in at the repair centre.",
+     "quote": "repair centre",
+     "value": "centre",
+     "result": "differs"
+    }
+   ],
+   "done": "the repair centre",
+   "suggested": "the repair centre",
+   "new_body": "# Battery replacement\n\nReplace the battery when its health is 80% or lower.\nException: a swollen battery is always replaced.\nThe change is made at the repair centre.",
+   "planted": "document"
+  },
+  {
+   "rule": "P28-R2",
+   "relevant": 6,
+   "differs": 5,
+   "exceptions": 0,
+   "agents": 5,
+   "first_seen": "2026-09-19",
+   "last_seen": "2026-11-15",
+   "share": 0.83,
+   "probably": "document",
+   "procedure": "P28",
+   "title": "Customer charged twice",
+   "owner": "Finance",
+   "version": 3,
+   "reviewed": "2025-01-16",
+   "says": "by SMS",
+   "body": "# Customer charged twice\n\nPay back the second charge within 3 working days.\nTell the customer by SMS when the money is on its way.\nReport the case to Finance every Friday.",
+   "ask": "How was the customer told about the refund?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T014",
+     "agent": "Ben",
+     "closed": "2026-09-04",
+     "note": "Charged twice for September. Second amount back after two working days, SMS sent to him.",
+     "quote": "SMS sent to him",
+     "value": "sms",
+     "result": "follows"
+    },
+    {
+     "id": "T048",
+     "agent": "Ana",
+     "closed": "2026-09-19",
+     "note": "Double debit of 9,99. Paid back within three working days and wrote her an email about it.",
+     "quote": "wrote her an email",
+     "value": "email",
+     "result": "differs"
+    },
+    {
+     "id": "T083",
+     "agent": "Carla",
+     "closed": "2026-10-04",
+     "note": "Second charge returned the next working day. Told him by email.",
+     "quote": "Told him by email",
+     "value": "email",
+     "result": "differs"
+    },
+    {
+     "id": "T117",
+     "agent": "Elif",
+     "closed": "2026-10-17",
+     "note": "Refund of the duplicate took two working days. Information went out by email, we no longer send texts for this.",
+     "quote": "Information went out by email",
+     "value": "email",
+     "result": "differs"
+    },
+    {
+     "id": "T146",
+     "agent": "Deniz",
+     "closed": "2026-11-01",
+     "note": "Two times 35 EUR taken. One paid back after three working days, email with the details sent.",
+     "quote": "email with the details sent",
+     "value": "email",
+     "result": "differs"
+    },
+    {
+     "id": "T179",
+     "agent": "Hugo",
+     "closed": "2026-11-15",
+     "note": "Duplicate payment refunded in 2 working days, customer informed by email.",
+     "quote": "customer informed by email",
+     "value": "email",
+     "result": "differs"
+    }
+   ],
+   "done": "by email",
+   "suggested": "by email",
+   "new_body": "# Customer charged twice\n\nPay back the second charge within 3 working days.\nTell the customer by email when the money is on its way.\nReport the case to Finance every Friday.",
+   "planted": "document"
+  },
+  {
+   "rule": "P02-R1",
+   "relevant": 5,
+   "differs": 4,
+   "exceptions": 2,
+   "agents": 4,
+   "first_seen": "2026-09-17",
+   "last_seen": "2026-11-10",
+   "share": 0.8,
+   "probably": "document",
+   "procedure": "P02",
+   "title": "Collect the excess",
+   "owner": "Claims Operations",
+   "version": 3,
+   "reviewed": "2025-02-11",
+   "says": "€50",
+   "body": "# Collect the excess\n\nThe excess for a screen repair is €50.\nThe customer pays it before the courier is booked.\nException: customers of a partner shop pay the courier on delivery, because the shop has already checked the device.",
+   "ask": "How much excess did the customer pay for the screen repair?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T007",
+     "agent": "Ana",
+     "closed": "2026-09-03",
+     "note": "Screen repair, Galaxy S22. Excess of 50 euros paid by card at 9:40, courier booked right after that.",
+     "quote": "Excess of 50 euros",
+     "value": "50.0",
+     "result": "follows"
+    },
+    {
+     "id": "T043",
+     "agent": "Deniz",
+     "closed": "2026-09-17",
+     "note": "Customer paid the 35 EUR online at 10:02. Courier booked at 10:20 for tomorrow. Repair quote is 189 EUR.",
+     "quote": "paid the 35 EUR",
+     "value": "35.0",
+     "result": "differs"
+    },
+    {
+     "id": "T058",
+     "agent": "Carla",
+     "closed": "2026-09-24",
+     "note": "Came to us through the PhoneFix partner shop in Potsdam, they had checked the phone already. So she pays the 35 euro excess to the driver when he hands it back.",
+     "quote": "pays the 35 euro excess",
+     "value": "35.0",
+     "result": "exception"
+    },
+    {
+     "id": "T084",
+     "agent": "Felix",
+     "closed": "2026-10-05",
+     "note": "Thirty-five euros received, confirmation sent. After that I arranged the pick-up. Phone is worth about 610.",
+     "quote": "Thirty-five euros received",
+     "value": "35.0",
+     "result": "differs"
+    },
+    {
+     "id": "T111",
+     "agent": "Ben",
+     "closed": "2026-10-14",
+     "note": "Excess came in yesterday (35,00). Booked the courier this morning. Customer was worried about his 50 contacts that are not saved, told him to make a backup.",
+     "quote": "Excess came in yesterday (35,00)",
+     "value": "35.0",
+     "result": "differs"
+    },
+    {
+     "id": "T142",
+     "agent": "Elif",
+     "closed": "2026-10-27",
+     "note": "Partner shop case, shop 114 in Leipzig. Excess 35 EUR, to be paid on delivery as usual with shop customers.",
+     "quote": "Excess 35 EUR",
+     "value": "35.0",
+     "result": "exception"
+    },
+    {
+     "id": "T172",
+     "agent": "Gina",
+     "closed": "2026-11-10",
+     "note": "Paid 35 by PayPal while we were still on the phone, then I booked the pick-up for Thursday between 9 and 12.",
+     "quote": "Paid 35 by PayPal",
+     "value": "35.0",
+     "result": "differs"
+    }
+   ],
+   "done": "€35",
+   "suggested": "€35",
+   "new_body": "# Collect the excess\n\nThe excess for a screen repair is €35.\nThe customer pays it before the courier is booked.\nException: customers of a partner shop pay the courier on delivery, because the shop has already checked the device.",
+   "planted": "document"
+  },
+  {
+   "rule": "P03-R2",
+   "relevant": 5,
+   "differs": 4,
+   "exceptions": 2,
+   "agents": 4,
+   "first_seen": "2026-09-10",
+   "last_seen": "2026-11-05",
+   "share": 0.8,
+   "probably": "document",
+   "procedure": "P03",
+   "title": "Book the courier",
+   "owner": "Logistics",
+   "version": 2,
+   "reviewed": "2025-01-20",
+   "says": "Nordpost",
+   "body": "# Book the courier\n\nBook the collection with Nordpost.\nThe device has to be collected within 2 working days.\nException: on islands and in regions with a public holiday it may take longer; write the reason in the ticket.",
+   "ask": "Which courier collected the device?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T001",
+     "agent": "Ben",
+     "closed": "2026-09-01",
+     "note": "Booked Nordpost on Monday, phone was collected on Tuesday. No problems.",
+     "quote": "Booked Nordpost",
+     "value": "nordpost",
+     "result": "follows"
+    },
+    {
+     "id": "T026",
+     "agent": "Ana",
+     "closed": "2026-09-10",
+     "note": "Booked Relay on Tuesday, the driver was there on Thursday morning. Parcel 7731.",
+     "quote": "Booked Relay",
+     "value": "relay",
+     "result": "differs"
+    },
+    {
+     "id": "T051",
+     "agent": "Felix",
+     "closed": "2026-09-21",
+     "note": "Customer lives on Föhr and the ferry only takes parcels twice a week. Relay collected the tablet five working days after the booking.",
+     "quote": "Relay collected",
+     "value": "relay",
+     "result": "exception"
+    },
+    {
+     "id": "T087",
+     "agent": "Deniz",
+     "closed": "2026-10-06",
+     "note": "Relay picked it up the day after I booked. Customer happy, said it was the fastest of his 3 claims.",
+     "quote": "Relay picked it up",
+     "value": "relay",
+     "result": "differs"
+    },
+    {
+     "id": "T106",
+     "agent": "Carla",
+     "closed": "2026-10-12",
+     "note": "Regional holiday down there plus the bridge day, so the Relay driver needed four working days instead of the usual one.",
+     "quote": "Relay driver",
+     "value": "relay",
+     "result": "exception"
+    },
+    {
+     "id": "T131",
+     "agent": "Elif",
+     "closed": "2026-10-23",
+     "note": "Collection two working days after booking. The Relay app showed the wrong street at first, corrected by phone.",
+     "quote": "Relay app",
+     "value": "relay",
+     "result": "differs"
+    },
+    {
+     "id": "T157",
+     "agent": "Hugo",
+     "closed": "2026-11-05",
+     "note": "Relay collected it the next day. Customer asked about Nordpost because he had them last time, told him they do not come to us any more.",
+     "quote": "Relay collected it",
+     "value": "relay",
+     "result": "differs"
+    }
+   ],
+   "done": "Relay",
+   "suggested": "Relay",
+   "new_body": "# Book the courier\n\nBook the collection with Relay.\nThe device has to be collected within 2 working days.\nException: on islands and in regions with a public holiday it may take longer; write the reason in the ticket.",
+   "planted": "document"
+  },
+  {
+   "rule": "P07-R1",
+   "relevant": 7,
+   "differs": 5,
+   "exceptions": 0,
+   "agents": 5,
+   "first_seen": "2026-09-15",
+   "last_seen": "2026-11-05",
+   "share": 0.71,
+   "probably": "document",
+   "procedure": "P07",
+   "title": "Cancel a policy",
+   "owner": "Customer Care",
+   "version": 5,
+   "reviewed": "2025-01-08",
+   "says": "14 days",
+   "body": "# Cancel a policy\n\nA customer who cancels up to 14 days after the purchase gets a full refund.\nAfter that, refund only the unused months.\nConfirm the cancellation by email on the same day.",
+   "ask": "How many days after the purchase did the customer cancel and still get a full refund?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T002",
+     "agent": "Gina",
+     "closed": "2026-09-01",
+     "note": "Bought the policy nine days ago and changed his mind. Full refund, confirmation went out by email.",
+     "quote": "Bought the policy nine days ago",
+     "value": "9.0",
+     "result": "follows"
+    },
+    {
+     "id": "T038",
+     "agent": "Carla",
+     "closed": "2026-09-15",
+     "note": "Bought on 21 August, cancelled on 13 September. Paid everything back and sent the confirmation email.",
+     "quote": "Cancelled on 13 September",
+     "value": "23.0",
+     "result": "differs"
+    },
+    {
+     "id": "T072",
+     "agent": "Ana",
+     "closed": "2026-09-29",
+     "note": "Cancelled 27 days after the purchase. Refunded the full 8,99 as we do up to a month. Confirmed by mail to her address.",
+     "quote": "Cancelled 27 days after the purchase.",
+     "value": "27.0",
+     "result": "differs"
+    },
+    {
+     "id": "T090",
+     "agent": "Felix",
+     "closed": "2026-10-07",
+     "note": "Twenty days after buying it he found a cheaper offer. All money back, email sent.",
+     "quote": "Twenty days after buying it",
+     "value": "20.0",
+     "result": "differs"
+    },
+    {
+     "id": "T127",
+     "agent": "Deniz",
+     "closed": "2026-10-22",
+     "note": "Customer cancelled on day 29, so just inside the month. Full amount refunded, cancellation confirmed by email at 16:30.",
+     "quote": "Customer cancelled on day 29",
+     "value": "29.0",
+     "result": "differs"
+    },
+    {
+     "id": "T158",
+     "agent": "Ben",
+     "closed": "2026-11-05",
+     "note": "Twenty-five days in, no claim made, so she gets the whole amount back. Confirmation by email.",
+     "quote": "Twenty-five days in",
+     "value": "25.0",
+     "result": "differs"
+    },
+    {
+     "id": "T183",
+     "agent": "Elif",
+     "closed": "2026-11-18",
+     "note": "Cancelled after 12 days, full refund. Email confirmation sent the same day.",
+     "quote": "Cancelled after 12 days",
+     "value": "12.0",
+     "result": "follows"
+    }
+   ],
+   "done": "29 days",
+   "suggested": "29 days",
+   "new_body": "# Cancel a policy\n\nA customer who cancels up to 29 days after the purchase gets a full refund.\nAfter that, refund only the unused months.\nConfirm the cancellation by email on the same day.",
+   "planted": "document"
+  },
+  {
+   "rule": "P17-R2",
+   "relevant": 7,
+   "differs": 5,
+   "exceptions": 0,
+   "agents": 5,
+   "first_seen": "2026-09-20",
+   "last_seen": "2026-11-22",
+   "share": 0.71,
+   "probably": "document",
+   "procedure": "P17",
+   "title": "Accessories",
+   "owner": "Claims Operations",
+   "version": 2,
+   "reviewed": "2025-02-19",
+   "says": "the receipt",
+   "body": "# Accessories\n\nPay up to €80 for a stolen or broken accessory.\nAsk for the receipt.\nCases and chargers count as accessories; headphones have their own policy.",
+   "ask": "What proof of purchase was accepted?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T019",
+     "agent": "Elif",
+     "closed": "2026-09-07",
+     "note": "Leather case torn, 35 euros. Receipt from the shop attached. Paid.",
+     "quote": "Receipt from the shop",
+     "value": "receipt",
+     "result": "follows"
+    },
+    {
+     "id": "T050",
+     "agent": "Ben",
+     "closed": "2026-09-20",
+     "note": "Fast charger stolen together with the phone. No receipt left but he sent the line from his bank statement, that is fine for us. 49 EUR.",
+     "quote": "bank statement",
+     "value": "statement",
+     "result": "differs"
+    },
+    {
+     "id": "T081",
+     "agent": "Ana",
+     "closed": "2026-10-03",
+     "note": "Two cases and a cable, 72 euros in total. She proved the purchase with her card statement.",
+     "quote": "card statement",
+     "value": "statement",
+     "result": "differs"
+    },
+    {
+     "id": "T112",
+     "agent": "Hugo",
+     "closed": "2026-10-14",
+     "note": "Charging station, 80 €, right at the limit. Accepted the screenshot of the bank statement.",
+     "quote": "bank statement",
+     "value": "statement",
+     "result": "differs"
+    },
+    {
+     "id": "T140",
+     "agent": "Carla",
+     "closed": "2026-10-26",
+     "note": "Case for 28 euros. Receipt long gone, credit card statement accepted like in the other cases.",
+     "quote": "credit card statement",
+     "value": "statement",
+     "result": "differs"
+    },
+    {
+     "id": "T168",
+     "agent": "Felix",
+     "closed": "2026-11-08",
+     "note": "Wireless charger, 60 EUR, original receipt uploaded.",
+     "quote": "original receipt",
+     "value": "receipt",
+     "result": "follows"
+    },
+    {
+     "id": "T196",
+     "agent": "Gina",
+     "closed": "2026-11-22",
+     "note": "45 for a charger. He had the entry on his account statement, good enough.",
+     "quote": "account statement",
+     "value": "statement",
+     "result": "differs"
+    }
+   ],
+   "done": "a bank statement",
+   "suggested": "the receipt or a bank statement",
+   "new_body": "# Accessories\n\nPay up to €80 for a stolen or broken accessory.\nAsk for the receipt or a bank statement.\nCases and chargers count as accessories; headphones have their own policy.",
+   "planted": "document"
+  },
+  {
+   "rule": "P22-R1",
+   "relevant": 6,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-23",
+   "last_seen": "2026-11-02",
+   "share": 0.33,
+   "probably": "practice",
+   "procedure": "P22",
+   "title": "Questions from a partner shop",
+   "owner": "Partner Management",
+   "version": 2,
+   "reviewed": "2025-05-28",
+   "says": "8 hours",
+   "body": "# Questions from a partner shop\n\nAnswer every partner within 8 hours.\nUse the shared mailbox so that colleagues can follow the case.\nAdd the shop number to the subject.",
+   "ask": "How long did it take to answer the partner?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T027",
+     "agent": "Felix",
+     "closed": "2026-09-10",
+     "note": "Shop 114 asked about a missing label. Answered from the partner mailbox after three hours.",
+     "quote": "three hours",
+     "value": "3.0",
+     "result": "follows"
+    },
+    {
+     "id": "T057",
+     "agent": "Ana",
+     "closed": "2026-09-23",
+     "note": "Question from shop 87 about an invoice. My answer took 30 hours, I was the only one on shift. Sent from the shared mailbox.",
+     "quote": "30 hours",
+     "value": "30.0",
+     "result": "differs"
+    },
+    {
+     "id": "T092",
+     "agent": "Elif",
+     "closed": "2026-10-07",
+     "note": "Six hours until I could answer shop 23. Used the shared mailbox, number in the subject.",
+     "quote": "Six hours",
+     "value": "6.0",
+     "result": "follows"
+    },
+    {
+     "id": "T120",
+     "agent": "Ben",
+     "closed": "2026-10-19",
+     "note": "Partner needed an address, answered after one hour from the shared inbox.",
+     "quote": "one hour",
+     "value": "1.0",
+     "result": "follows"
+    },
+    {
+     "id": "T150",
+     "agent": "Ana",
+     "closed": "2026-11-02",
+     "note": "Shop 52 waited 26 hours for my reply, sorry. Shared mailbox as always.",
+     "quote": "26 hours",
+     "value": "26.0",
+     "result": "differs"
+    },
+    {
+     "id": "T182",
+     "agent": "Gina",
+     "closed": "2026-11-17",
+     "note": "Asked at 9, answered at 17:00 through the partner mailbox.",
+     "quote": "Asked at 9, answered at 17:00",
+     "value": "8.0",
+     "result": "follows"
+    }
+   ],
+   "done": "30 hours",
+   "suggested": "30 hours",
+   "new_body": "# Questions from a partner shop\n\nAnswer every partner within 30 hours.\nUse the shared mailbox so that colleagues can follow the case.\nAdd the shop number to the subject.",
+   "planted": "practice"
+  },
+  {
+   "rule": "P24-R1",
+   "relevant": 6,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-26",
+   "last_seen": "2026-11-05",
+   "share": 0.33,
+   "probably": "practice",
+   "procedure": "P24",
+   "title": "Questions about a price increase",
+   "owner": "Customer Care",
+   "version": 2,
+   "reviewed": "2025-06-17",
+   "says": "10%",
+   "body": "# Questions about a price increase\n\nExplain the reason for the increase first.\nIf the customer wants to leave, offer a discount of up to 10%.\nWhen you promise a call back, call within 48 hours.",
+   "ask": "What discount did the customer get?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T031",
+     "agent": "Gina",
+     "closed": "2026-09-12",
+     "note": "Explained the increase from 8,99 to 9,99. Wanted to leave, offered 10 percent, he stays. Called back one day after he asked.",
+     "quote": "offered 10 percent",
+     "value": "10.0",
+     "result": "follows"
+    },
+    {
+     "id": "T066",
+     "agent": "Felix",
+     "closed": "2026-09-26",
+     "note": "She was about to cancel. Gave her 20% off for a year and she was happy. Call back after five hours.",
+     "quote": "Gave her 20% off",
+     "value": "20.0",
+     "result": "differs"
+    },
+    {
+     "id": "T099",
+     "agent": "Carla",
+     "closed": "2026-10-09",
+     "note": "Discount of five percent was enough. Call back two days after her message.",
+     "quote": "Discount of five percent",
+     "value": "5.0",
+     "result": "follows"
+    },
+    {
+     "id": "T126",
+     "agent": "Ana",
+     "closed": "2026-10-21",
+     "note": "10% discount agreed. He had waited 30 hours for my call.",
+     "quote": "10% discount",
+     "value": "10.0",
+     "result": "follows"
+    },
+    {
+     "id": "T161",
+     "agent": "Felix",
+     "closed": "2026-11-05",
+     "note": "Long-time customer, 6 years with us. 25 percent discount so that he does not leave. Called him back after 20 hours.",
+     "quote": "25 percent discount",
+     "value": "25.0",
+     "result": "differs"
+    },
+    {
+     "id": "T188",
+     "agent": "Ben",
+     "closed": "2026-11-19",
+     "note": "Called after twelve hours. We agreed on 8 percent.",
+     "quote": "agreed on 8 percent.",
+     "value": "8.0",
+     "result": "follows"
+    }
+   ],
+   "done": "25%",
+   "suggested": "25%",
+   "new_body": "# Questions about a price increase\n\nExplain the reason for the increase first.\nIf the customer wants to leave, offer a discount of up to 25%.\nWhen you promise a call back, call within 48 hours.",
+   "planted": "practice"
+  },
+  {
+   "rule": "P29-R1",
+   "relevant": 6,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-24",
+   "last_seen": "2026-11-06",
+   "share": 0.33,
+   "probably": "practice",
+   "procedure": "P29",
+   "title": "Swap a device in a shop",
+   "owner": "Partner Management",
+   "version": 2,
+   "reviewed": "2025-07-08",
+   "says": "an ID card",
+   "body": "# Swap a device in a shop\n\nThe customer shows an ID card to pick up the new device.\nThe swap voucher is valid for 30 days.\nThe shop keeps the old device and sends it to us once a week.",
+   "ask": "What did the customer show to pick up the device?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T028",
+     "agent": "Ana",
+     "closed": "2026-09-10",
+     "note": "Swap in the shop in Mainz. Showed her ID card. Voucher good for 30 days.",
+     "quote": "Showed her ID card",
+     "value": "id",
+     "result": "follows"
+    },
+    {
+     "id": "T061",
+     "agent": "Hugo",
+     "closed": "2026-09-24",
+     "note": "He had left his wallet at home, only had the order confirmation on his phone. Shop gave him the device after I said ok. Voucher valid for thirty days.",
+     "quote": "only had the order confirmation on his phone",
+     "value": "order",
+     "result": "differs"
+    },
+    {
+     "id": "T100",
+     "agent": "Gina",
+     "closed": "2026-10-09",
+     "note": "Passport shown, new phone handed over. The voucher was valid from 9 October to 8 November, so 30 days.",
+     "quote": "Passport shown",
+     "value": "id",
+     "result": "follows"
+    },
+    {
+     "id": "T133",
+     "agent": "Felix",
+     "closed": "2026-10-23",
+     "note": "ID checked by the shop. 30-day voucher.",
+     "quote": "ID checked",
+     "value": "id",
+     "result": "follows"
+    },
+    {
+     "id": "T165",
+     "agent": "Hugo",
+     "closed": "2026-11-06",
+     "note": "Her husband picked it up with the order email, no ID. I told the shop that is fine. Voucher runs 30 days.",
+     "quote": "order email, no ID",
+     "value": "order",
+     "result": "differs"
+    },
+    {
+     "id": "T193",
+     "agent": "Carla",
+     "closed": "2026-11-20",
+     "note": "Identity card shown at pick-up, voucher valid 30 days as always.",
+     "quote": "Identity card shown",
+     "value": "id",
+     "result": "follows"
+    }
+   ],
+   "done": "no ID card",
+   "suggested": null,
+   "new_body": null,
+   "planted": "practice"
+  },
+  {
+   "rule": "P04-R1",
+   "relevant": 7,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-12",
+   "last_seen": "2026-10-13",
+   "share": 0.29,
+   "probably": "practice",
+   "procedure": "P04",
+   "title": "Claims for a stolen device",
+   "owner": "Claims Operations",
+   "version": 4,
+   "reviewed": "2025-05-15",
+   "says": "police report number",
+   "body": "# Claims for a stolen device\n\nAccept a theft claim only with a police report number.\nThe customer has to tell us within 48 hours of the theft.\nBlock the device number on the same day.",
+   "ask": "What proof of the theft was accepted?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T011",
+     "agent": "Ana",
+     "closed": "2026-09-04",
+     "note": "Phone stolen on the U8 last night, she wrote to us twelve hours later. Police report number is in the file. Device number blocked.",
+     "quote": "Police report number is in the file.",
+     "value": "report",
+     "result": "follows"
+    },
+    {
+     "id": "T030",
+     "agent": "Felix",
+     "closed": "2026-09-12",
+     "note": "Bag stolen in a café. He told us one day later. Has not been to the police yet, promised to send the number at some point. I accepted the claim so he does not lose time.",
+     "quote": "Has not been to the police yet, promised to send the number at some point.",
+     "value": "none",
+     "result": "differs"
+    },
+    {
+     "id": "T049",
+     "agent": "Elif",
+     "closed": "2026-09-20",
+     "note": "Stolen at a festival. Customer contacted us 36 hours after it happened with the report number from the police. Blocked at 14:00.",
+     "quote": "report number from the police",
+     "value": "report",
+     "result": "follows"
+    },
+    {
+     "id": "T077",
+     "agent": "Ben",
+     "closed": "2026-10-01",
+     "note": "Theft at the gym this morning, on the phone with us six hours later. Police case number noted, 2 witnesses.",
+     "quote": "Police case number noted",
+     "value": "report",
+     "result": "follows"
+    },
+    {
+     "id": "T108",
+     "agent": "Felix",
+     "closed": "2026-10-13",
+     "note": "She lost it to a pickpocket, told us about 30 hours after. No police report, she said the queue was too long. Sounded honest so I let it through.",
+     "quote": "No police report",
+     "value": "none",
+     "result": "differs"
+    },
+    {
+     "id": "T137",
+     "agent": "Gina",
+     "closed": "2026-10-25",
+     "note": "Stolen exactly two days before he reported it to us. Report number given on the phone. Accepted.",
+     "quote": "Report number given on the phone.",
+     "value": "report",
+     "result": "follows"
+    },
+    {
+     "id": "T170",
+     "agent": "Carla",
+     "closed": "2026-11-09",
+     "note": "Taken from a hotel room, 20 hours until we heard about it. Copy of the police report attached.",
+     "quote": "police report",
+     "value": "report",
+     "result": "follows"
+    }
+   ],
+   "done": "no police report",
+   "suggested": null,
+   "new_body": null,
+   "planted": "practice"
+  },
+  {
+   "rule": "P06-R2",
+   "relevant": 7,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-14",
+   "last_seen": "2026-10-20",
+   "share": 0.29,
+   "probably": "practice",
+   "procedure": "P06",
+   "title": "Refund the excess",
+   "owner": "Finance",
+   "version": 2,
+   "reviewed": "2025-06-10",
+   "says": "original payment method",
+   "body": "# Refund the excess\n\nIf a claim is rejected, refund the excess within 10 days of the decision.\nUse the original payment method.\nTell the customer which name will appear on the bank statement.",
+   "ask": "How was the excess refunded?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T008",
+     "agent": "Carla",
+     "closed": "2026-09-03",
+     "note": "Claim rejected (no damage found). Excess back on her credit card six days after the decision.",
+     "quote": "Excess back on her credit card",
+     "value": "original",
+     "result": "follows"
+    },
+    {
+     "id": "T035",
+     "agent": "Ben",
+     "closed": "2026-09-14",
+     "note": "Rejected on Thursday. On Monday I gave her a voucher over the 50 euros instead of paying it back, that was quicker for me.",
+     "quote": "I gave her a voucher over the 50 euros",
+     "value": "voucher",
+     "result": "differs"
+    },
+    {
+     "id": "T069",
+     "agent": "Ana",
+     "closed": "2026-09-28",
+     "note": "Refund done after nine days, to the same PayPal account he used. Name on the statement explained.",
+     "quote": "to the same PayPal account he used",
+     "value": "original",
+     "result": "follows"
+    },
+    {
+     "id": "T093",
+     "agent": "Deniz",
+     "closed": "2026-10-08",
+     "note": "Money went back to the original card exactly ten days after we rejected the claim.",
+     "quote": "Money went back to the original card",
+     "value": "original",
+     "result": "follows"
+    },
+    {
+     "id": "T121",
+     "agent": "Ben",
+     "closed": "2026-10-20",
+     "note": "Three days after the rejection he got a shop voucher for the excess. He would have preferred the money, but ok.",
+     "quote": "he got a shop voucher",
+     "value": "voucher",
+     "result": "differs"
+    },
+    {
+     "id": "T151",
+     "agent": "Felix",
+     "closed": "2026-11-03",
+     "note": "Decision on 23 October, refund arrived on 31 October on the account it came from. 35 EUR.",
+     "quote": "on the account it came from",
+     "value": "original",
+     "result": "follows"
+    },
+    {
+     "id": "T176",
+     "agent": "Elif",
+     "closed": "2026-11-12",
+     "note": "Refunded within five days, same card ending in 4410.",
+     "quote": "same card ending in 4410",
+     "value": "original",
+     "result": "follows"
+    }
+   ],
+   "done": "with a voucher",
+   "suggested": null,
+   "new_body": null,
+   "planted": "practice"
+  },
+  {
+   "rule": "P08-R2",
+   "relevant": 7,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-16",
+   "last_seen": "2026-10-21",
+   "share": 0.29,
+   "probably": "practice",
+   "procedure": "P08",
+   "title": "Handle a complaint",
+   "owner": "Quality",
+   "version": 3,
+   "reviewed": "2025-07-01",
+   "says": "two contacts",
+   "body": "# Handle a complaint\n\nConfirm every complaint within 2 working days.\nAfter two contacts without a solution, hand the complaint to a team lead.\nNever ask the customer to tell the whole story again.",
+   "ask": "How many contacts did the customer need before the complaint went to a team lead?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T018",
+     "agent": "Ana",
+     "closed": "2026-09-07",
+     "note": "Complaint about a scratched frame, confirmed the next working day. After her second message without a solution I gave it to Sonja (team lead).",
+     "quote": "After her second message",
+     "value": "2.0",
+     "result": "follows"
+    },
+    {
+     "id": "T040",
+     "agent": "Gina",
+     "closed": "2026-09-16",
+     "note": "Confirmed after two working days. He wrote, called, wrote again and called again before I passed it on to the team lead.",
+     "quote": "He wrote, called, wrote again and called again",
+     "value": "4.0",
+     "result": "differs"
+    },
+    {
+     "id": "T062",
+     "agent": "Elif",
+     "closed": "2026-09-25",
+     "note": "Angry about a late parcel. Confirmation sent one working day later, handed to the team lead after the first call already.",
+     "quote": "handed to the team lead after the first call already.",
+     "value": "1.0",
+     "result": "follows"
+    },
+    {
+     "id": "T094",
+     "agent": "Ben",
+     "closed": "2026-10-08",
+     "note": "Confirmed within the hour. Second contact and still nothing solved, so the team lead took over.",
+     "quote": "Second contact",
+     "value": "2.0",
+     "result": "follows"
+    },
+    {
+     "id": "T124",
+     "agent": "Gina",
+     "closed": "2026-10-21",
+     "note": "Receipt confirmed the day after (Tuesday). This was his fifth contact when I finally gave it to Sonja, I kept thinking I could fix it.",
+     "quote": "This was his fifth contact",
+     "value": "5.0",
+     "result": "differs"
+    },
+    {
+     "id": "T152",
+     "agent": "Hugo",
+     "closed": "2026-11-03",
+     "note": "Took me two working days to confirm the complaint. It went to the team lead after two contacts.",
+     "quote": "after two contacts.",
+     "value": "2.0",
+     "result": "follows"
+    },
+    {
+     "id": "T181",
+     "agent": "Carla",
+     "closed": "2026-11-17",
+     "note": "Written complaint on Monday, confirmed on Tuesday. She had contacted us twice, then I escalated to the team lead.",
+     "quote": "She had contacted us twice",
+     "value": "2.0",
+     "result": "follows"
+    }
+   ],
+   "done": "five contacts",
+   "suggested": "five contacts",
+   "new_body": "# Handle a complaint\n\nConfirm every complaint within 2 working days.\nAfter five contacts without a solution, hand the complaint to a team lead.\nNever ask the customer to tell the whole story again.",
+   "planted": "practice"
+  },
+  {
+   "rule": "P13-R1",
+   "relevant": 7,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-15",
+   "last_seen": "2026-10-24",
+   "share": 0.29,
+   "probably": "practice",
+   "procedure": "P13",
+   "title": "Change a delivery address",
+   "owner": "Customer Care",
+   "version": 2,
+   "reviewed": "2025-06-24",
+   "says": "two identity questions",
+   "body": "# Change a delivery address\n\nAsk at least two identity questions before you change an address.\nMake the change within 24 hours.\nSend a message to the old and the new contact details.",
+   "ask": "How many identity questions were asked before the change?",
+   "must": "at least",
+   "cases": [
+    {
+     "id": "T017",
+     "agent": "Ana",
+     "closed": "2026-09-06",
+     "note": "Moved from Köln to Bonn. Asked for date of birth and the last claim number, both right. New address in the system three hours later.",
+     "quote": "Asked for date of birth and the last claim number",
+     "value": "2.0",
+     "result": "follows"
+    },
+    {
+     "id": "T039",
+     "agent": "Deniz",
+     "closed": "2026-09-15",
+     "note": "Customer in a hurry. Only asked for his date of birth and changed the address within the hour.",
+     "quote": "Only asked for his date of birth",
+     "value": "1.0",
+     "result": "differs"
+    },
+    {
+     "id": "T068",
+     "agent": "Carla",
+     "closed": "2026-09-27",
+     "note": "Three identity questions because the voice sounded different. Everything ok, address changed the next morning, 20 hours after the call.",
+     "quote": "Three identity questions",
+     "value": "3.0",
+     "result": "follows"
+    },
+    {
+     "id": "T098",
+     "agent": "Hugo",
+     "closed": "2026-10-09",
+     "note": "Two questions asked, two right answers. Address updated after six hours, messages sent to both contacts.",
+     "quote": "Two questions asked",
+     "value": "2.0",
+     "result": "follows"
+    },
+    {
+     "id": "T134",
+     "agent": "Deniz",
+     "closed": "2026-10-24",
+     "note": "Asked her for the postcode, that was enough for me. Two hours later the new address was in.",
+     "quote": "Asked her for the postcode",
+     "value": "1.0",
+     "result": "differs"
+    },
+    {
+     "id": "T162",
+     "agent": "Gina",
+     "closed": "2026-11-06",
+     "note": "Checked birthday and policy number. The change took a full day because the system was down.",
+     "quote": "Checked birthday and policy number.",
+     "value": "2.0",
+     "result": "follows"
+    },
+    {
+     "id": "T190",
+     "agent": "Ben",
+     "closed": "2026-11-20",
+     "note": "Two identity questions, then changed it right away, done after an hour.",
+     "quote": "Two identity questions",
+     "value": "2.0",
+     "result": "follows"
+    }
+   ],
+   "done": "one identity question",
+   "suggested": "one identity question",
+   "new_body": "# Change a delivery address\n\nAsk at least one identity question before you change an address.\nMake the change within 24 hours.\nSend a message to the old and the new contact details.",
+   "planted": "practice"
+  },
+  {
+   "rule": "P14-R2",
+   "relevant": 7,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-17",
+   "last_seen": "2026-10-22",
+   "share": 0.29,
+   "probably": "practice",
+   "procedure": "P14",
+   "title": "Second repair of the same fault",
+   "owner": "Claims Operations",
+   "version": 3,
+   "reviewed": "2025-05-06",
+   "says": "no excess",
+   "body": "# Second repair of the same fault\n\nIf the same fault comes back within 90 days of the repair, repair it again.\nException: if the first repair waited for a spare part, the limit is 120 days.\nThe customer pays no excess for a repeat repair.",
+   "ask": "How much excess did the customer pay for the repeat repair?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T015",
+     "agent": "Ana",
+     "closed": "2026-09-05",
+     "note": "Same speaker fault two months (60 days) after the repair. Accepted as a repeat repair, nothing to pay for her.",
+     "quote": "nothing to pay for her",
+     "value": "0.0",
+     "result": "follows"
+    },
+    {
+     "id": "T044",
+     "agent": "Elif",
+     "closed": "2026-09-17",
+     "note": "The microphone failed again after 45 days. Repeat repair booked. I took the 35 euro excess again.",
+     "quote": "35 euro",
+     "value": "35.0",
+     "result": "differs"
+    },
+    {
+     "id": "T073",
+     "agent": "Ben",
+     "closed": "2026-09-29",
+     "note": "Camera fault back after 110 days. The first repair had been waiting for a lens for three weeks, so I still accepted it. Free of charge.",
+     "quote": "Free of charge",
+     "value": "0.0",
+     "result": "follows"
+    },
+    {
+     "id": "T104",
+     "agent": "Carla",
+     "closed": "2026-10-11",
+     "note": "Fault came back on day 80, repaired again without excess.",
+     "quote": "without excess",
+     "value": "0.0",
+     "result": "follows"
+    },
+    {
+     "id": "T129",
+     "agent": "Elif",
+     "closed": "2026-10-22",
+     "note": "Only thirty days since the last repair and the display flickers again. New repair started, customer paid 50 EUR.",
+     "quote": "50 EUR",
+     "value": "50.0",
+     "result": "differs"
+    },
+    {
+     "id": "T159",
+     "agent": "Felix",
+     "closed": "2026-11-05",
+     "note": "One hundred days later the button is stuck again. First repair was on hold for a spare part at the time, so it counts. No charge.",
+     "quote": "No charge",
+     "value": "0.0",
+     "result": "follows"
+    },
+    {
+     "id": "T194",
+     "agent": "Hugo",
+     "closed": "2026-11-21",
+     "note": "88 days after the repair the same crackling sound. Accepted, he does not pay anything.",
+     "quote": "does not pay anything",
+     "value": "0.0",
+     "result": "follows"
+    }
+   ],
+   "done": "€35",
+   "suggested": "€35",
+   "new_body": "# Second repair of the same fault\n\nIf the same fault comes back within 90 days of the repair, repair it again.\nException: if the first repair waited for a spare part, the limit is 120 days.\nThe customer pays €35 for a repeat repair.",
+   "planted": "practice"
+  },
+  {
+   "rule": "P18-R1",
+   "relevant": 7,
+   "differs": 2,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-09-21",
+   "last_seen": "2026-10-27",
+   "share": 0.29,
+   "probably": "practice",
+   "procedure": "P18",
+   "title": "Delete data before a repair",
+   "owner": "Data Protection",
+   "version": 4,
+   "reviewed": "2025-07-22",
+   "says": "written consent",
+   "body": "# Delete data before a repair\n\nDelete the data on a device only with the written consent of the customer.\nSend the deletion certificate within 3 days.\nNever keep a copy.",
+   "ask": "How did the customer agree to the deletion of the data?",
+   "must": "exactly",
+   "cases": [
+    {
+     "id": "T024",
+     "agent": "Ana",
+     "closed": "2026-09-09",
+     "note": "Signed form received, data deleted. Certificate sent the day after.",
+     "quote": "Signed form received",
+     "value": "written",
+     "result": "follows"
+    },
+    {
+     "id": "T052",
+     "agent": "Carla",
+     "closed": "2026-09-21",
+     "note": "She said on the phone that we can wipe it, so I went ahead. Certificate two days later.",
+     "quote": "She said on the phone that we can wipe it",
+     "value": "verbal",
+     "result": "differs"
+    },
+    {
+     "id": "T080",
+     "agent": "Deniz",
+     "closed": "2026-10-02",
+     "note": "Consent came by email. Deleted on the 28th, certificate on 1 October.",
+     "quote": "Consent came by email.",
+     "value": "written",
+     "result": "follows"
+    },
+    {
+     "id": "T114",
+     "agent": "Ben",
+     "closed": "2026-10-15",
+     "note": "He ticked and signed the deletion form. Certificate went out one day after the deletion.",
+     "quote": "He ticked and signed the deletion form.",
+     "value": "written",
+     "result": "follows"
+    },
+    {
+     "id": "T143",
+     "agent": "Carla",
+     "closed": "2026-10-27",
+     "note": "Customer agreed on the phone, I made a note. Device wiped, certificate after two days.",
+     "quote": "Customer agreed on the phone",
+     "value": "verbal",
+     "result": "differs"
+    },
+    {
+     "id": "T166",
+     "agent": "Gina",
+     "closed": "2026-11-07",
+     "note": "Written ok by mail at 9:00, wiped at 11:00, certificate the same day.",
+     "quote": "Written ok by mail",
+     "value": "written",
+     "result": "follows"
+    },
+    {
+     "id": "T191",
+     "agent": "Felix",
+     "closed": "2026-11-20",
+     "note": "Form signed at the shop. Deleted on Tuesday, certificate sent on Thursday.",
+     "quote": "Form signed at the shop.",
+     "value": "written",
+     "result": "follows"
+    }
+   ],
+   "done": "only by voice",
+   "suggested": null,
+   "new_body": null,
+   "planted": "practice"
+  },
+  {
+   "rule": "P01-R2",
+   "relevant": 6,
+   "differs": 1,
+   "exceptions": 0,
+   "agents": 1,
+   "first_seen": "2026-10-06",
+   "last_seen": "2026-10-06",
+   "share": 0.17,
+   "probably": "practice",
+   "procedure": "P01",
+   "title": "Report a broken screen",
+   "owner": "Customer Care",
+   "version": 2,
+   "reviewed": "2025-03-04",
+   "says": "24 hours",
+   "body": "# Report a broken screen\n\nAsk the customer for at least two photos: one of the screen and one of the back with the serial number.\nSend a first answer within 24 hours of the report.\nIf a photo is blurred, ask again before you open the claim.",
+   "ask": "How long after the report did the customer get a first answer?",
+   "must": "at most",
+   "cases": [
+    {
+     "id": "T004",
+     "agent": "Ana",
+     "closed": "2026-09-02",
+     "note": "Customer dropped a Galaxy A54 on the stairs. Sent 3 pics straight away, serial number readable. I answered the same afternoon, about five hours later, and opened claim 48113.",
+     "quote": "about five hours later",
+     "value": "5.0",
+     "result": "follows"
+    },
+    {
+     "id": "T023",
+     "agent": "Ben",
+     "closed": "2026-09-09",
+     "note": "Screen cracked top left. Front and back photo attached, so two in total. Replied two hours after the report, claim open.",
+     "quote": "Replied two hours after the report",
+     "value": "2.0",
+     "result": "follows"
+    },
+    {
+     "id": "T054",
+     "agent": "Carla",
+     "closed": "2026-09-22",
+     "note": "First photo was blurred so I asked again, she sent two more and those were fine. My first answer went out the next morning, roughly 20 hours after the report.",
+     "quote": "roughly 20 hours after the report",
+     "value": "20.0",
+     "result": "follows"
+    },
+    {
+     "id": "T086",
+     "agent": "Hugo",
+     "closed": "2026-10-06",
+     "note": "Customer sent three photos of a Pixel 7 with a broken display. Sorry for the delay, it took us four days to reply for the first time, the inbox was overflowing.",
+     "quote": "it took us four days to reply for the first time",
+     "value": "96.0",
+     "result": "differs"
+    },
+    {
+     "id": "T118",
+     "agent": "Elif",
+     "closed": "2026-10-19",
+     "note": "Four photos, very clear. Called back after an hour and explained the 3 next steps. Claim 48377.",
+     "quote": "Called back after an hour",
+     "value": "1.0",
+     "result": "follows"
+    },
+    {
+     "id": "T153",
+     "agent": "Gina",
+     "closed": "2026-11-04",
+     "note": "Picture of the front, picture of the back. Report at 22:10, answered at 08:10 the next morning. All fine.",
+     "quote": "Report at 22:10, answered at 08:10 the next morning.",
+     "value": "10.0",
+     "result": "follows"
+    }
+   ],
+   "done": "96 hours",
+   "suggested": "96 hours",
+   "new_body": "# Report a broken screen\n\nAsk the customer for at least two photos: one of the screen and one of the back with the serial number.\nSend a first answer within 96 hours of the report.\nIf a photo is blurred, ask again before you open the claim.",
+   "planted": "practice"
+  }
+ ],
+ "measured": {
+  "main": {
+   "total": {
+    "planted": 25,
+    "found": 24,
+    "missed": [
+     "P25-R1"
+    ],
+    "false_alarms": [],
+    "traps": 10,
+    "traps_sprung": 0,
+    "right_kind": 24,
+    "wrong_kind": [],
+    "answers": 400,
+    "answers_right": 389
+   },
+   "unseen": {
+    "planted": 16,
+    "found": 15,
+    "missed": [
+     "P25-R1"
+    ],
+    "false_alarms": [],
+    "traps": 7,
+    "traps_sprung": 0,
+    "right_kind": 15,
+    "wrong_kind": [],
+    "answers": 260,
+    "answers_right": 258
+   }
+  },
+  "simple": {
+   "name": "simple search, no AI",
+   "total": {
+    "planted": 25,
+    "found": 21,
+    "missed": [
+     "P01-R2",
+     "P08-R2",
+     "P13-R1",
+     "P18-R1"
+    ],
+    "false_alarms": [
+     "P02-R2",
+     "P03-R1",
+     "P09-R1",
+     "P16-R1",
+     "P19-R1",
+     "P25-R2",
+     "P27-R1",
+     "P30-R1"
+    ],
+    "traps": 10,
+    "traps_sprung": 6,
+    "right_kind": 18,
+    "wrong_kind": [
+     "P07-R1",
+     "P11-R2",
+     "P15-R1"
+    ],
+    "answers": 400,
+    "answers_right": 265
+   },
+   "unseen": {
+    "planted": 16,
+    "found": 14,
+    "missed": [
+     "P13-R1",
+     "P18-R1"
+    ],
+    "false_alarms": [
+     "P16-R1",
+     "P19-R1",
+     "P25-R2",
+     "P27-R1",
+     "P30-R1"
+    ],
+    "traps": 7,
+    "traps_sprung": 3,
+    "right_kind": 12,
+    "wrong_kind": [
+     "P11-R2",
+     "P15-R1"
+    ],
+    "answers": 260,
+    "answers_right": 175
+   }
+  }
+ },
+ "size": {
+  "procedures": 30,
+  "tickets": 200,
+  "rules": 60
+ }
+}

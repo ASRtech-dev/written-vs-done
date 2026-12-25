@@ -1,0 +1,244 @@
+{
+  "id": "wvdWeeklyCheck01",
+  "name": "Written vs. Done: weekly check",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Every Monday at 8\nAsks for findings nobody has seen yet and writes to the owner of each procedure.\n\nA finding is marked as sent **after** the email is out. If the mail server is down, it goes out next week instead of getting lost.",
+        "width": 420,
+        "height": 200
+      },
+      "id": "note--460",
+      "name": "Note -460",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -460,
+        -260
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "every-monday-at-8",
+      "name": "Every Monday at 8",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -440,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "try-it-now",
+      "name": "Try it now",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -440,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.service }}/findings",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "get-new-findings",
+      "name": "Get new findings",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        0,
+        80
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// One plain message per finding. The owner decides on a form; nothing changes from this email.\nconst f = $json;\nconst mailbox = f.owner.toLowerCase().replace(/[^a-z]+/g, '-');\nconst reason = f.probably === 'document'\n  ? 'Most of the team works like this, so the document is probably old.'\n  : 'Only a few cases are like this, so the document is probably right.';\nconst link = `${$('Settings').first().json.form}?Finding=${f.rule}`;\nreturn { json: {\n  rule: f.rule,\n  to: `${mailbox}@fernway.example`,\n  subject: `${f.title}: written \"${f.says}\", done \"${f.done}\"`,\n  text: [\n    `Procedure: ${f.title} (version ${f.version})`,\n    `Written:   ${f.says}`,\n    `Done:      ${f.done}, in ${f.differs} of ${f.relevant} tickets since ${f.first_seen}`,\n    '', `Example: ${f.example}`, '', reason, '', `Who is right? Decide here: ${link}`,\n  ].join('\\n'),\n} };"
+      },
+      "id": "write-the-message",
+      "name": "Write the message",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "written-vs-done@fernway.example",
+        "toEmail": "={{ $json.to }}",
+        "subject": "={{ $json.subject }}",
+        "emailFormat": "text",
+        "text": "={{ $json.text }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "send-to-the-owner",
+      "name": "Send to the owner",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        440,
+        80
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "wvdMailbox000001",
+          "name": "Demo mailbox (Mailpit)"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Settings').first().json.service }}/findings/{{ $('Write the message').item.json.rule }}/sent",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "mark-as-sent",
+      "name": "Mark as sent",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        80
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "service",
+              "name": "service",
+              "value": "http://app:8765",
+              "type": "string"
+            },
+            {
+              "id": "form",
+              "name": "form",
+              "value": "http://localhost:5680/form/decide",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "settings",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -220,
+        80
+      ]
+    }
+  ],
+  "connections": {
+    "Every Monday at 8": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Try it now": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get new findings": {
+      "main": [
+        [
+          {
+            "node": "Write the message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write the message": {
+      "main": [
+        [
+          {
+            "node": "Send to the owner",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send to the owner": {
+      "main": [
+        [
+          {
+            "node": "Mark as sent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Get new findings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin",
+    "errorWorkflow": "wvdSomethingBad1"
+  },
+  "pinData": {},
+  "tags": []
+}

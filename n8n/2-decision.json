@@ -1,0 +1,398 @@
+{
+  "id": "wvdDecisionForm1",
+  "name": "Written vs. Done: decision",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## A person decides\nThe link in the email opens this form. A decision needs a name and counts once: the second answer for the same version is refused.",
+        "width": 420,
+        "height": 200
+      },
+      "id": "note--460",
+      "name": "Note -460",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -460,
+        -260
+      ]
+    },
+    {
+      "parameters": {
+        "formTitle": "Who is right?",
+        "formDescription": "The procedure and the work do not match. Nothing changes until you decide.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Finding",
+              "placeholder": "P02-R1",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Decision",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "The document is old"
+                  },
+                  {
+                    "option": "The team needs help"
+                  },
+                  {
+                    "option": "It is an allowed exception"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Your name",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "New text (leave empty to use the suggestion)",
+              "fieldType": "textarea"
+            }
+          ]
+        },
+        "responseMode": "lastNode",
+        "options": {
+          "path": "decide",
+          "appendAttribution": false
+        }
+      },
+      "id": "who-is-right?",
+      "name": "Who is right?",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        -440,
+        0
+      ],
+      "webhookId": "decide"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.service }}/findings/{{ encodeURIComponent($json.Finding.trim()) }}/decision",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ decision: {'The document is old': 'change_document', 'The team needs help': 'help_team', 'It is an allowed exception': 'exception'}[$json.Decision], decided_by: $json['Your name'], new_body: $json['New text (leave empty to use the suggestion)'] || undefined }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "save-the-decision",
+      "name": "Save the decision",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -20,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "change_document",
+                    "leftValue": "={{ $json.decision }}",
+                    "rightValue": "change_document",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "change_document"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "help_team",
+                    "leftValue": "={{ $json.decision }}",
+                    "rightValue": "help_team",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "help_team"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "exception",
+                    "leftValue": "={{ $json.decision }}",
+                    "rightValue": "exception",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "exception"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "what-was-decided",
+      "name": "What was decided",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        240,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "written-vs-done@fernway.example",
+        "toEmail": "team@fernway.example",
+        "subject": "={{ $json.title }}: version {{ $json.new_version }}",
+        "emailFormat": "text",
+        "text": "={{ $json.title }} has a new version. {{ $json.decided_by }} approved it.\n\n{{ $json.new_body.replace(/^# .*\\n+/, '') }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "tell-the-team",
+      "name": "Tell the team",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        500,
+        -260
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "wvdMailbox000001",
+          "name": "Demo mailbox (Mailpit)"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "fromEmail": "written-vs-done@fernway.example",
+        "toEmail": "team-lead@fernway.example",
+        "subject": "={{ $json.title }}: somebody may need help",
+        "emailFormat": "text",
+        "text": "=The procedure stays as it is: {{ $json.says }}.\n{{ $json.decided_by }} asks you to talk to the person in private. The tickets are in the tool.",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "tell-the-team-lead",
+      "name": "Tell the team lead",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        500,
+        -80
+      ],
+      "credentials": {
+        "smtp": {
+          "id": "wvdMailbox000001",
+          "name": "Demo mailbox (Mailpit)"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "operation": "completion",
+        "completionTitle": "Saved",
+        "completionMessage": "Thank you. The decision is recorded with your name.",
+        "options": {}
+      },
+      "id": "saved",
+      "name": "Saved",
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 1,
+      "position": [
+        780,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "completion",
+        "completionTitle": "Not saved",
+        "completionMessage": "={{ $json.error?.message?.includes('already decided') || $json.error?.status === 409 ? 'Somebody already decided this one.' : $json.error?.message?.includes('write the new text') ? 'There is no suggested text for this one. Go back and write the new text.' : 'The decision could not be saved. Check the finding number and try again.' }}",
+        "options": {}
+      },
+      "id": "not-saved",
+      "name": "Not saved",
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 1,
+      "position": [
+        240,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "service",
+              "name": "service",
+              "value": "http://app:8765",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "settings",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Who is right?": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save the decision": {
+      "main": [
+        [
+          {
+            "node": "What was decided",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Not saved",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "What was decided": {
+      "main": [
+        [
+          {
+            "node": "Tell the team",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Tell the team lead",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Saved",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tell the team": {
+      "main": [
+        [
+          {
+            "node": "Saved",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tell the team lead": {
+      "main": [
+        [
+          {
+            "node": "Saved",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Save the decision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin",
+    "errorWorkflow": "wvdSomethingBad1"
+  },
+  "pinData": {},
+  "tags": []
+}

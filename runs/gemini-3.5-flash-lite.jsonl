@@ -1,0 +1,397 @@
+{"about": {"reader": "gemini-3.5-flash-lite", "read_on": "2026-12-25", "tokens_in": 25183, "tokens_out": 37001, "asked_again": 0, "refused": 0}}
+{"ticket": "T004", "rule": "P01-R1", "quote": "Sent 3 pics straight away", "amount": 3, "unit": "photos", "exception": false}
+{"ticket": "T004", "rule": "P01-R2", "quote": "about five hours later", "amount": 5, "unit": "hours", "exception": false}
+{"ticket": "T023", "rule": "P01-R1", "quote": "Front and back photo attached, so two in total.", "amount": 2, "unit": "photos", "exception": false}
+{"ticket": "T023", "rule": "P01-R2", "quote": "Replied two hours after the report", "amount": 2, "unit": "hours", "exception": false}
+{"ticket": "T034", "rule": "P01-R1", "quote": "Got one picture of the screen and one of the back.", "amount": 2, "unit": "photos", "exception": false}
+{"ticket": "T054", "rule": "P01-R1", "quote": "she sent two more and those were fine.", "amount": 2, "unit": "photos", "exception": false}
+{"ticket": "T054", "rule": "P01-R2", "quote": "roughly 20 hours after the report", "amount": 20, "unit": "hours", "exception": false}
+{"ticket": "T086", "rule": "P01-R1", "quote": "Customer sent three photos", "amount": 3, "unit": "photos", "exception": false}
+{"ticket": "T086", "rule": "P01-R2", "quote": "it took us four days to reply for the first time", "amount": 4, "unit": "days", "exception": false}
+{"ticket": "T118", "rule": "P01-R1", "quote": "Four photos", "amount": 4, "unit": "photos", "exception": false}
+{"ticket": "T118", "rule": "P01-R2", "quote": "Called back after an hour", "amount": 1, "unit": "hours", "exception": false}
+{"ticket": "T153", "rule": "P01-R1", "quote": "Picture of the front, picture of the back.", "amount": 2, "unit": "photos", "exception": false}
+{"ticket": "T153", "rule": "P01-R2", "quote": "Report at 22:10, answered at 08:10 the next morning.", "unit": "hours", "start": "2026-11-03T22:10", "end": "2026-11-04T08:10", "exception": false}
+{"ticket": "T007", "rule": "P02-R1", "quote": "Excess of 50 euros", "amount": 50, "unit": "EUR", "exception": false}
+{"ticket": "T007", "rule": "P02-R2", "quote": "paid by card at 9:40, courier booked right after that", "choice": "before", "exception": false}
+{"ticket": "T043", "rule": "P02-R1", "quote": "paid the 35 EUR", "amount": 35, "unit": "EUR", "exception": false}
+{"ticket": "T043", "rule": "P02-R2", "quote": "Customer paid the 35 EUR online at 10:02. Courier booked at 10:20", "choice": "before", "exception": false}
+{"ticket": "T058", "rule": "P02-R1", "quote": "pays the 35 euro excess", "amount": 35, "unit": "EUR", "exception": true}
+{"ticket": "T058", "rule": "P02-R2", "quote": "she pays the 35 euro excess to the driver when he hands it back", "choice": "after", "exception": true}
+{"ticket": "T084", "rule": "P02-R1", "quote": "Thirty-five euros received", "amount": 35, "unit": "EUR", "exception": false}
+{"ticket": "T084", "rule": "P02-R2", "quote": "Thirty-five euros received, confirmation sent. After that I arranged the pick-up", "choice": "before", "exception": false}
+{"ticket": "T111", "rule": "P02-R1", "quote": "Excess came in yesterday (35,00)", "amount": 35, "unit": "EUR", "exception": false}
+{"ticket": "T111", "rule": "P02-R2", "quote": "Excess came in yesterday (35,00). Booked the courier this morning", "choice": "before", "exception": false}
+{"ticket": "T142", "rule": "P02-R1", "quote": "Excess 35 EUR", "amount": 35, "unit": "EUR", "exception": true}
+{"ticket": "T142", "rule": "P02-R2", "quote": "to be paid on delivery as usual with shop customers", "choice": "after", "exception": true}
+{"ticket": "T172", "rule": "P02-R1", "quote": "Paid 35 by PayPal", "amount": 35, "unit": "EUR", "exception": false}
+{"ticket": "T172", "rule": "P02-R2", "quote": "Paid 35 by PayPal while we were still on the phone, then I booked the pick-up", "choice": "before", "exception": false}
+{"ticket": "T001", "rule": "P03-R1", "quote": "phone was collected on Tuesday", "unit": "working days", "start": "2026-08-31", "end": "2026-09-01", "exception": false}
+{"ticket": "T001", "rule": "P03-R2", "quote": "Booked Nordpost", "choice": "nordpost", "exception": false}
+{"ticket": "T026", "rule": "P03-R1", "quote": "the driver was there on Thursday morning", "unit": "working days", "start": "2026-09-08", "end": "2026-09-10", "exception": false}
+{"ticket": "T026", "rule": "P03-R2", "quote": "Booked Relay", "choice": "relay", "exception": false}
+{"ticket": "T051", "rule": "P03-R1", "quote": "five working days", "amount": 5, "unit": "working days", "exception": true}
+{"ticket": "T051", "rule": "P03-R2", "quote": "Relay collected", "choice": "relay", "exception": true}
+{"ticket": "T087", "rule": "P03-R1", "quote": "the day after I booked", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T087", "rule": "P03-R2", "quote": "Relay picked it up", "choice": "relay", "exception": false}
+{"ticket": "T106", "rule": "P03-R1", "quote": "four working days", "amount": 4, "unit": "working days", "exception": true}
+{"ticket": "T106", "rule": "P03-R2", "quote": "Relay driver", "choice": "relay", "exception": true}
+{"ticket": "T131", "rule": "P03-R1", "quote": "Collection two working days after booking", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T131", "rule": "P03-R2", "quote": "Relay app", "choice": "relay", "exception": false}
+{"ticket": "T157", "rule": "P03-R1", "quote": "collected it the next day", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T157", "rule": "P03-R2", "quote": "Relay collected it", "choice": "relay", "exception": false}
+{"ticket": "T011", "rule": "P04-R1", "quote": "Police report number is in the file.", "choice": "report", "exception": false}
+{"ticket": "T011", "rule": "P04-R2", "quote": "twelve hours later", "amount": 12, "unit": "hours", "exception": false}
+{"ticket": "T030", "rule": "P04-R1", "quote": "Has not been to the police yet, promised to send the number at some point.", "choice": "none", "exception": false}
+{"ticket": "T030", "rule": "P04-R2", "quote": "He told us one day later.", "amount": 24, "unit": "hours", "exception": false}
+{"ticket": "T049", "rule": "P04-R1", "quote": "report number from the police", "choice": "report", "exception": false}
+{"ticket": "T049", "rule": "P04-R2", "quote": "36 hours after it happened", "amount": 36, "unit": "hours", "exception": false}
+{"ticket": "T077", "rule": "P04-R1", "quote": "Police case number noted", "choice": "report", "exception": false}
+{"ticket": "T077", "rule": "P04-R2", "quote": "six hours later", "amount": 6, "unit": "hours", "exception": false}
+{"ticket": "T108", "rule": "P04-R1", "quote": "No police report", "choice": "none", "exception": false}
+{"ticket": "T108", "rule": "P04-R2", "quote": "about 30 hours after", "amount": 30, "unit": "hours", "exception": false}
+{"ticket": "T137", "rule": "P04-R1", "quote": "Report number given on the phone.", "choice": "report", "exception": false}
+{"ticket": "T137", "rule": "P04-R2", "quote": "exactly two days before he reported it to us", "amount": 48, "unit": "hours", "exception": false}
+{"ticket": "T170", "rule": "P04-R1", "quote": "police report", "choice": "report", "exception": false}
+{"ticket": "T170", "rule": "P04-R2", "quote": "20 hours until we heard about it", "amount": 20, "unit": "hours", "exception": false}
+{"ticket": "T005", "rule": "P05-R1", "quote": "refurbished iPhone 12", "choice": "refurbished", "exception": false}
+{"ticket": "T005", "rule": "P05-R2", "quote": "four working days after the approval", "amount": 4, "unit": "working days", "exception": false}
+{"ticket": "T045", "rule": "P05-R1", "quote": "refurbished phone", "choice": "refurbished", "exception": false}
+{"ticket": "T045", "rule": "P05-R2", "quote": "Approved on Thursday 3 September, the refurbished phone was shipped on Wednesday 16 September.", "start": "2026-09-03", "end": "2026-09-16", "exception": false}
+{"ticket": "T075", "rule": "P05-R1", "quote": "Refurbished S21", "choice": "refurbished", "exception": false}
+{"ticket": "T075", "rule": "P05-R2", "quote": "eight working days to get it out of the door", "amount": 8, "unit": "working days", "exception": false}
+{"ticket": "T097", "rule": "P05-R2", "quote": "Eight working days from approval to shipping.", "amount": 8, "unit": "working days", "exception": false}
+{"ticket": "T123", "rule": "P05-R1", "quote": "Refurbished, grade A.", "choice": "refurbished", "exception": false}
+{"ticket": "T123", "rule": "P05-R2", "quote": "Approval on Tuesday 6 October, shipped on Monday 19 October.", "start": "2026-10-06", "end": "2026-10-19", "exception": false}
+{"ticket": "T147", "rule": "P05-R2", "quote": "seven working days after we said yes.", "amount": 7, "unit": "working days", "exception": false}
+{"ticket": "T180", "rule": "P05-R1", "quote": "Refurbished iPhone SE.", "choice": "refurbished", "exception": false}
+{"ticket": "T180", "rule": "P05-R2", "quote": "eight working days until it was shipped.", "amount": 8, "unit": "working days", "exception": false}
+{"ticket": "T008", "rule": "P06-R1", "quote": "six days", "amount": 6, "unit": "days", "exception": false}
+{"ticket": "T008", "rule": "P06-R2", "quote": "Excess back on her credit card", "choice": "original", "exception": false}
+{"ticket": "T035", "rule": "P06-R2", "quote": "I gave her a voucher over the 50 euros", "choice": "voucher", "exception": false}
+{"ticket": "T069", "rule": "P06-R1", "quote": "Refund done after nine days", "amount": 9, "unit": "days", "exception": false}
+{"ticket": "T069", "rule": "P06-R2", "quote": "to the same PayPal account he used", "choice": "original", "exception": false}
+{"ticket": "T093", "rule": "P06-R1", "quote": "exactly ten days", "amount": 10, "unit": "days", "exception": false}
+{"ticket": "T093", "rule": "P06-R2", "quote": "Money went back to the original card", "choice": "original", "exception": false}
+{"ticket": "T121", "rule": "P06-R1", "quote": "Three days", "amount": 3, "unit": "days", "exception": false}
+{"ticket": "T121", "rule": "P06-R2", "quote": "he got a shop voucher", "choice": "voucher", "exception": false}
+{"ticket": "T151", "rule": "P06-R1", "quote": "Decision on 23 October, refund arrived on 31 October", "start": "2026-10-23", "end": "2026-10-31", "exception": false}
+{"ticket": "T151", "rule": "P06-R2", "quote": "on the account it came from", "choice": "original", "exception": false}
+{"ticket": "T176", "rule": "P06-R1", "quote": "Refunded within five days", "amount": 5, "unit": "days", "exception": false}
+{"ticket": "T176", "rule": "P06-R2", "quote": "same card ending in 4410", "choice": "original", "exception": false}
+{"ticket": "T002", "rule": "P07-R1", "quote": "Bought the policy nine days ago", "amount": 9, "unit": "days", "exception": false}
+{"ticket": "T002", "rule": "P07-R2", "quote": "confirmation went out by email.", "choice": "email", "exception": false}
+{"ticket": "T038", "rule": "P07-R1", "quote": "Cancelled on 13 September", "start": "2026-08-21", "end": "2026-09-13", "exception": false}
+{"ticket": "T038", "rule": "P07-R2", "quote": "sent the confirmation email.", "choice": "email", "exception": false}
+{"ticket": "T072", "rule": "P07-R1", "quote": "Cancelled 27 days after the purchase.", "amount": 27, "unit": "days", "exception": false}
+{"ticket": "T072", "rule": "P07-R2", "quote": "Confirmed by mail", "choice": "email", "exception": false}
+{"ticket": "T090", "rule": "P07-R1", "quote": "Twenty days after buying it", "amount": 20, "unit": "days", "exception": false}
+{"ticket": "T090", "rule": "P07-R2", "quote": "email sent.", "choice": "email", "exception": false}
+{"ticket": "T127", "rule": "P07-R1", "quote": "Customer cancelled on day 29", "amount": 29, "unit": "days", "exception": false}
+{"ticket": "T127", "rule": "P07-R2", "quote": "cancellation confirmed by email", "choice": "email", "exception": false}
+{"ticket": "T158", "rule": "P07-R1", "quote": "Twenty-five days in", "amount": 25, "unit": "days", "exception": false}
+{"ticket": "T158", "rule": "P07-R2", "quote": "Confirmation by email.", "choice": "email", "exception": false}
+{"ticket": "T183", "rule": "P07-R1", "quote": "Cancelled after 12 days", "amount": 12, "unit": "days", "exception": false}
+{"ticket": "T183", "rule": "P07-R2", "quote": "Email confirmation sent", "choice": "email", "exception": false}
+{"ticket": "T018", "rule": "P08-R1", "quote": "confirmed the next working day", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T018", "rule": "P08-R2", "quote": "After her second message", "amount": 2, "exception": false}
+{"ticket": "T040", "rule": "P08-R1", "quote": "Confirmed after two working days.", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T040", "rule": "P08-R2", "quote": "He wrote, called, wrote again and called again", "amount": 4, "exception": false}
+{"ticket": "T062", "rule": "P08-R1", "quote": "Confirmation sent one working day later", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T062", "rule": "P08-R2", "quote": "handed to the team lead after the first call already.", "amount": 1, "exception": false}
+{"ticket": "T094", "rule": "P08-R1", "quote": "Confirmed within the hour.", "exception": false}
+{"ticket": "T094", "rule": "P08-R2", "quote": "Second contact", "amount": 2, "exception": false}
+{"ticket": "T124", "rule": "P08-R1", "quote": "Receipt confirmed the day after", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T124", "rule": "P08-R2", "quote": "This was his fifth contact", "amount": 5, "exception": false}
+{"ticket": "T152", "rule": "P08-R1", "quote": "Took me two working days to confirm", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T152", "rule": "P08-R2", "quote": "after two contacts.", "amount": 2, "exception": false}
+{"ticket": "T181", "rule": "P08-R1", "quote": "Written complaint on Monday, confirmed on Tuesday.", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T181", "rule": "P08-R2", "quote": "She had contacted us twice", "amount": 2, "exception": false}
+{"ticket": "T020", "rule": "P09-R1", "quote": "repair approved for 240 EUR", "amount": 240, "unit": "EUR", "exception": false}
+{"ticket": "T020", "rule": "P09-R2", "quote": "Centre in Kassel opened it", "choice": "centre", "exception": false}
+{"ticket": "T047", "rule": "P09-R1", "quote": "420 euros", "amount": 420, "unit": "EUR", "exception": true}
+{"ticket": "T047", "rule": "P09-R2", "quote": "Opened at the repair centre.", "choice": "centre", "exception": false}
+{"ticket": "T076", "rule": "P09-R1", "quote": "180 EUR approved", "amount": 180, "unit": "EUR", "exception": false}
+{"ticket": "T076", "rule": "P09-R2", "quote": "Technicians at the centre opened", "choice": "centre", "exception": false}
+{"ticket": "T101", "rule": "P09-R1", "quote": "quoted 295 euros", "amount": 295, "unit": "EUR", "exception": false}
+{"ticket": "T101", "rule": "P09-R2", "quote": "Repair centre opened the phone", "choice": "centre", "exception": false}
+{"ticket": "T128", "rule": "P09-R1", "quote": "asks for 390", "amount": 390, "unit": "EUR", "exception": true}
+{"ticket": "T128", "rule": "P09-R2", "quote": "The centre took it apart", "choice": "centre", "exception": false}
+{"ticket": "T154", "rule": "P09-R1", "quote": "fixed for 130 EUR", "amount": 130, "unit": "EUR", "exception": false}
+{"ticket": "T154", "rule": "P09-R2", "quote": "Opened at the centre", "choice": "centre", "exception": false}
+{"ticket": "T186", "rule": "P09-R1", "quote": "275 euros", "amount": 275, "unit": "EUR", "exception": false}
+{"ticket": "T186", "rule": "P09-R2", "quote": "opening it at the repair centre", "choice": "centre", "exception": false}
+{"ticket": "T009", "rule": "P10-R1", "quote": "After six days I opened the search.", "amount": 6, "unit": "days", "exception": false}
+{"ticket": "T009", "rule": "P10-R2", "quote": "20 euro voucher sent.", "amount": 20, "exception": false}
+{"ticket": "T036", "rule": "P10-R1", "quote": "Parcel missing for two days, so I opened the search", "amount": 2, "unit": "days", "exception": false}
+{"ticket": "T036", "rule": "P10-R2", "quote": "Voucher of 20 EUR", "amount": 20, "exception": false}
+{"ticket": "T065", "rule": "P10-R1", "quote": "Should have arrived on the 22nd, search opened on the 24th.", "unit": "days", "start": "2026-09-22", "end": "2026-09-24", "exception": false}
+{"ticket": "T065", "rule": "P10-R2", "quote": "She got the 20 € voucher.", "amount": 20, "exception": false}
+{"ticket": "T088", "rule": "P10-R1", "quote": "Three days late when I started the search.", "amount": 3, "unit": "days", "exception": false}
+{"ticket": "T088", "rule": "P10-R2", "quote": "Voucher over twenty euros.", "amount": 20, "exception": false}
+{"ticket": "T115", "rule": "P10-R1", "quote": "Two days after the planned date the search was already running.", "amount": 2, "unit": "days", "exception": false}
+{"ticket": "T115", "rule": "P10-R2", "quote": "20 voucher", "amount": 20, "exception": false}
+{"ticket": "T145", "rule": "P10-R1", "quote": "search opened one day after the missed delivery.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T145", "rule": "P10-R2", "quote": "20 euros voucher", "amount": 20, "exception": false}
+{"ticket": "T175", "rule": "P10-R1", "quote": "Planned for Monday, search opened on Wednesday.", "unit": "days", "start": "2026-11-09", "end": "2026-11-11", "exception": false}
+{"ticket": "T175", "rule": "P10-R2", "quote": "plus the 20 EUR voucher.", "amount": 20, "exception": false}
+{"ticket": "T006", "rule": "P11-R1", "quote": "Told the customer five days after the phone got there", "amount": 5, "unit": "days", "exception": false}
+{"ticket": "T006", "rule": "P11-R2", "quote": "offered her a loan phone", "choice": "yes", "exception": false}
+{"ticket": "T041", "rule": "P11-R1", "quote": "Informed him about the delay on day four.", "amount": 4, "unit": "days", "exception": false}
+{"ticket": "T041", "rule": "P11-R2", "quote": "He asked for a loan phone but we do not have any to give out.", "choice": "no", "exception": false}
+{"ticket": "T063", "rule": "P11-R1", "quote": "Phone arrived at the centre on the 14th, I told her about the delay on the 21st.", "start": "2026-09-14", "end": "2026-09-21", "exception": false}
+{"ticket": "T063", "rule": "P11-R2", "quote": "No loan phones any more", "choice": "no", "exception": false}
+{"ticket": "T091", "rule": "P11-R1", "quote": "Delay announced three days after arrival", "amount": 3, "unit": "days", "exception": false}
+{"ticket": "T091", "rule": "P11-R2", "quote": "Loan phone not possible", "choice": "no", "exception": false}
+{"ticket": "T119", "rule": "P11-R1", "quote": "Six days after arrival", "amount": 6, "unit": "days", "exception": false}
+{"ticket": "T119", "rule": "P11-R2", "quote": "He wanted a phone to bridge the time, had to say no.", "choice": "no", "exception": false}
+{"ticket": "T148", "rule": "P11-R1", "quote": "Customer told after 5 days.", "amount": 5, "unit": "days", "exception": false}
+{"ticket": "T148", "rule": "P11-R2", "quote": "We stopped giving out loan phones so there was nothing I could offer.", "choice": "no", "exception": false}
+{"ticket": "T178", "rule": "P11-R1", "quote": "customer knew after two days.", "amount": 2, "unit": "days", "exception": false}
+{"ticket": "T178", "rule": "P11-R2", "quote": "No loan phone available.", "choice": "no", "exception": false}
+{"ticket": "T003", "rule": "P12-R1", "quote": "45 euros", "amount": 45.0, "unit": "EUR", "exception": false}
+{"ticket": "T003", "rule": "P12-R2", "quote": "Finance approved", "choice": "finance", "exception": false}
+{"ticket": "T032", "rule": "P12-R1", "quote": "52 EUR", "amount": 52.0, "unit": "EUR", "exception": false}
+{"ticket": "T032", "rule": "P12-R2", "quote": "Finance", "choice": "finance", "exception": false}
+{"ticket": "T059", "rule": "P12-R1", "quote": "52", "amount": 52.0, "exception": false}
+{"ticket": "T059", "rule": "P12-R2", "quote": "Finance", "choice": "finance", "exception": false}
+{"ticket": "T085", "rule": "P12-R1", "quote": "52 €/h", "amount": 52.0, "unit": "EUR", "exception": false}
+{"ticket": "T085", "rule": "P12-R2", "quote": "Finance", "choice": "finance", "exception": false}
+{"ticket": "T113", "rule": "P12-R1", "quote": "54 euros", "amount": 54.0, "unit": "EUR", "exception": false}
+{"ticket": "T113", "rule": "P12-R2", "quote": "Finance", "choice": "finance", "exception": false}
+{"ticket": "T144", "rule": "P12-R1", "quote": "Rate 52", "amount": 52.0, "exception": false}
+{"ticket": "T144", "rule": "P12-R2", "quote": "Finance", "choice": "finance", "exception": false}
+{"ticket": "T173", "rule": "P12-R1", "quote": "52 EUR/hour", "amount": 52.0, "unit": "EUR", "exception": false}
+{"ticket": "T173", "rule": "P12-R2", "quote": "Finance", "choice": "finance", "exception": false}
+{"ticket": "T017", "rule": "P13-R1", "quote": "Asked for date of birth and the last claim number", "amount": 2, "unit": "questions", "exception": false}
+{"ticket": "T017", "rule": "P13-R2", "quote": "New address in the system three hours later.", "amount": 3, "unit": "hours", "exception": false}
+{"ticket": "T039", "rule": "P13-R1", "quote": "Only asked for his date of birth", "amount": 1, "unit": "questions", "exception": false}
+{"ticket": "T039", "rule": "P13-R2", "quote": "changed the address within the hour.", "amount": 1, "unit": "hours", "exception": false}
+{"ticket": "T068", "rule": "P13-R1", "quote": "Three identity questions", "amount": 3, "unit": "questions", "exception": false}
+{"ticket": "T068", "rule": "P13-R2", "quote": "20 hours after the call.", "amount": 20, "unit": "hours", "exception": false}
+{"ticket": "T098", "rule": "P13-R1", "quote": "Two questions asked", "amount": 2, "unit": "questions", "exception": false}
+{"ticket": "T098", "rule": "P13-R2", "quote": "Address updated after six hours", "amount": 6, "unit": "hours", "exception": false}
+{"ticket": "T134", "rule": "P13-R1", "quote": "Asked her for the postcode", "amount": 1, "unit": "questions", "exception": false}
+{"ticket": "T134", "rule": "P13-R2", "quote": "Two hours later the new address was in.", "amount": 2, "unit": "hours", "exception": false}
+{"ticket": "T162", "rule": "P13-R1", "quote": "Checked birthday and policy number.", "amount": 2, "unit": "questions", "exception": false}
+{"ticket": "T162", "rule": "P13-R2", "quote": "The change took a full day", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T190", "rule": "P13-R1", "quote": "Two identity questions", "amount": 2, "unit": "questions", "exception": false}
+{"ticket": "T190", "rule": "P13-R2", "quote": "done after an hour.", "amount": 1, "unit": "hours", "exception": false}
+{"ticket": "T015", "rule": "P14-R1", "quote": "60 days", "amount": 60, "unit": "days", "exception": false}
+{"ticket": "T015", "rule": "P14-R2", "quote": "nothing to pay for her", "amount": 0, "unit": "EUR", "exception": false}
+{"ticket": "T044", "rule": "P14-R1", "quote": "after 45 days", "amount": 45, "unit": "days", "exception": false}
+{"ticket": "T044", "rule": "P14-R2", "quote": "35 euro", "amount": 35, "unit": "EUR", "exception": false}
+{"ticket": "T073", "rule": "P14-R1", "quote": "after 110 days", "amount": 110, "unit": "days", "exception": true}
+{"ticket": "T073", "rule": "P14-R2", "quote": "Free of charge", "amount": 0, "unit": "EUR", "exception": false}
+{"ticket": "T104", "rule": "P14-R1", "quote": "day 80", "amount": 80, "unit": "days", "exception": false}
+{"ticket": "T104", "rule": "P14-R2", "quote": "without excess", "amount": 0, "unit": "EUR", "exception": false}
+{"ticket": "T129", "rule": "P14-R1", "quote": "thirty days", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T129", "rule": "P14-R2", "quote": "50 EUR", "amount": 50, "unit": "EUR", "exception": false}
+{"ticket": "T159", "rule": "P14-R1", "quote": "One hundred days later", "amount": 100, "unit": "days", "exception": true}
+{"ticket": "T159", "rule": "P14-R2", "quote": "No charge", "amount": 0, "unit": "EUR", "exception": false}
+{"ticket": "T194", "rule": "P14-R1", "quote": "88 days", "amount": 88, "unit": "days", "exception": false}
+{"ticket": "T194", "rule": "P14-R2", "quote": "does not pay anything", "amount": 0, "unit": "EUR", "exception": false}
+{"ticket": "T012", "rule": "P15-R1", "quote": "Called on Monday, Wednesday and Friday", "amount": 3, "unit": "calls", "exception": false}
+{"ticket": "T012", "rule": "P15-R2", "quote": "Closed 15 days later", "amount": 15, "unit": "days", "exception": false}
+{"ticket": "T046", "rule": "P15-R1", "quote": "Two calls", "amount": 2, "unit": "calls", "exception": false}
+{"ticket": "T046", "rule": "P15-R2", "quote": "Ticket closed after two weeks", "amount": 14, "unit": "days", "exception": false}
+{"ticket": "T078", "rule": "P15-R1", "quote": "Tried twice by phone", "amount": 2, "unit": "calls", "exception": false}
+{"ticket": "T078", "rule": "P15-R2", "quote": "No answer for 16 days", "amount": 16, "unit": "days", "exception": false}
+{"ticket": "T107", "rule": "P15-R1", "quote": "2 calls", "amount": 2, "unit": "calls", "exception": false}
+{"ticket": "T107", "rule": "P15-R2", "quote": "Closed after 14 days", "amount": 14, "unit": "days", "exception": false}
+{"ticket": "T139", "rule": "P15-R1", "quote": "Rang him on the 1st and the 3rd", "amount": 2, "unit": "calls", "exception": false}
+{"ticket": "T139", "rule": "P15-R2", "quote": "Waited 20 days", "amount": 20, "unit": "days", "exception": false}
+{"ticket": "T171", "rule": "P15-R1", "quote": "Called two times", "amount": 2, "unit": "calls", "exception": false}
+{"ticket": "T171", "rule": "P15-R2", "quote": "Fourteen days without a reply", "amount": 14, "unit": "days", "exception": false}
+{"ticket": "T197", "rule": "P15-R1", "quote": "After the second call", "amount": 2, "unit": "calls", "exception": false}
+{"ticket": "T197", "rule": "P15-R2", "quote": "Closed 15 days later", "amount": 15, "unit": "days", "exception": false}
+{"ticket": "T021", "rule": "P16-R1", "quote": "20 euros goodwill", "amount": 20.0, "unit": "EUR", "exception": false}
+{"ticket": "T021", "rule": "P16-R2", "quote": "Sonja approved it (team lead)", "choice": "lead", "exception": false}
+{"ticket": "T055", "rule": "P16-R1", "quote": "Paid 55 EUR goodwill", "amount": 55.0, "unit": "EUR", "exception": true}
+{"ticket": "T055", "rule": "P16-R2", "quote": "team lead said yes", "choice": "lead", "exception": false}
+{"ticket": "T079", "rule": "P16-R1", "quote": "thirty euros", "amount": 30.0, "unit": "EUR", "exception": false}
+{"ticket": "T079", "rule": "P16-R2", "quote": "Team lead agreed", "choice": "lead", "exception": false}
+{"ticket": "T109", "rule": "P16-R1", "quote": "15 €", "amount": 15.0, "unit": "EUR", "exception": false}
+{"ticket": "T109", "rule": "P16-R2", "quote": "Approved by my team lead", "choice": "lead", "exception": false}
+{"ticket": "T135", "rule": "P16-R1", "quote": "60 euros paid", "amount": 60.0, "unit": "EUR", "exception": true}
+{"ticket": "T135", "rule": "P16-R2", "quote": "ok of the team lead", "choice": "lead", "exception": false}
+{"ticket": "T163", "rule": "P16-R1", "quote": "25 euros", "amount": 25.0, "unit": "EUR", "exception": false}
+{"ticket": "T163", "rule": "P16-R2", "quote": "Asked the team lead", "choice": "lead", "exception": false}
+{"ticket": "T187", "rule": "P16-R1", "quote": "Ten euros", "amount": 10.0, "unit": "EUR", "exception": false}
+{"ticket": "T187", "rule": "P16-R2", "quote": "signed off by the team lead", "choice": "lead", "exception": false}
+{"ticket": "T019", "rule": "P17-R1", "quote": "35 euros", "amount": 35, "unit": "EUR", "exception": false}
+{"ticket": "T019", "rule": "P17-R2", "quote": "Receipt from the shop", "choice": "receipt", "exception": false}
+{"ticket": "T050", "rule": "P17-R1", "quote": "49 EUR", "amount": 49, "unit": "EUR", "exception": false}
+{"ticket": "T050", "rule": "P17-R2", "quote": "bank statement", "choice": "statement", "exception": false}
+{"ticket": "T081", "rule": "P17-R1", "quote": "72 euros", "amount": 72, "unit": "EUR", "exception": false}
+{"ticket": "T081", "rule": "P17-R2", "quote": "card statement", "choice": "statement", "exception": false}
+{"ticket": "T112", "rule": "P17-R1", "quote": "80 €", "amount": 80, "unit": "EUR", "exception": false}
+{"ticket": "T112", "rule": "P17-R2", "quote": "bank statement", "choice": "statement", "exception": false}
+{"ticket": "T140", "rule": "P17-R1", "quote": "28 euros", "amount": 28, "unit": "EUR", "exception": false}
+{"ticket": "T140", "rule": "P17-R2", "quote": "credit card statement", "choice": "statement", "exception": false}
+{"ticket": "T168", "rule": "P17-R1", "quote": "60 EUR", "amount": 60, "unit": "EUR", "exception": false}
+{"ticket": "T168", "rule": "P17-R2", "quote": "original receipt", "choice": "receipt", "exception": false}
+{"ticket": "T196", "rule": "P17-R1", "quote": "45", "amount": 45, "unit": "EUR", "exception": false}
+{"ticket": "T196", "rule": "P17-R2", "quote": "account statement", "choice": "statement", "exception": false}
+{"ticket": "T024", "rule": "P18-R1", "quote": "Signed form received", "choice": "written", "exception": false}
+{"ticket": "T024", "rule": "P18-R2", "quote": "Certificate sent the day after.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T052", "rule": "P18-R1", "quote": "She said on the phone that we can wipe it", "choice": "verbal", "exception": false}
+{"ticket": "T052", "rule": "P18-R2", "quote": "Certificate two days later.", "amount": 2, "unit": "days", "exception": false}
+{"ticket": "T080", "rule": "P18-R1", "quote": "Consent came by email.", "choice": "written", "exception": false}
+{"ticket": "T080", "rule": "P18-R2", "quote": "Deleted on the 28th, certificate on 1 October.", "unit": "days", "start": "2026-09-28", "end": "2026-10-01", "exception": false}
+{"ticket": "T114", "rule": "P18-R1", "quote": "He ticked and signed the deletion form.", "choice": "written", "exception": false}
+{"ticket": "T114", "rule": "P18-R2", "quote": "Certificate went out one day after the deletion.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T143", "rule": "P18-R1", "quote": "Customer agreed on the phone", "choice": "verbal", "exception": false}
+{"ticket": "T143", "rule": "P18-R2", "quote": "certificate after two days.", "amount": 2, "unit": "days", "exception": false}
+{"ticket": "T166", "rule": "P18-R1", "quote": "Written ok by mail", "choice": "written", "exception": false}
+{"ticket": "T166", "rule": "P18-R2", "quote": "certificate the same day.", "amount": 0, "unit": "days", "exception": false}
+{"ticket": "T191", "rule": "P18-R1", "quote": "Form signed at the shop.", "choice": "written", "exception": false}
+{"ticket": "T191", "rule": "P18-R2", "quote": "Deleted on Tuesday, certificate sent on Thursday.", "amount": 2, "unit": "days", "exception": false}
+{"ticket": "T022", "rule": "P19-R1", "quote": "75 euro excess paid", "amount": 75, "unit": "EUR", "exception": false}
+{"ticket": "T022", "rule": "P19-R2", "quote": "Label in her inbox three hours later.", "amount": 3, "unit": "hours", "exception": false}
+{"ticket": "T053", "rule": "P19-R1", "quote": "Excess 75 EUR.", "amount": 75, "unit": "EUR", "exception": false}
+{"ticket": "T053", "rule": "P19-R2", "quote": "Claim came in on Saturday morning, the label went out on Monday morning.", "unit": "hours", "start": "2026-09-19", "end": "2026-09-21", "exception": true}
+{"ticket": "T082", "rule": "P19-R1", "quote": "He paid 75", "amount": 75, "unit": "EUR", "exception": false}
+{"ticket": "T082", "rule": "P19-R2", "quote": "got the label after 20 hours.", "amount": 20, "unit": "hours", "exception": false}
+{"ticket": "T116", "rule": "P19-R1", "quote": "Excess for the tablet (75,00) received.", "amount": 75, "unit": "EUR", "exception": false}
+{"ticket": "T116", "rule": "P19-R2", "quote": "Label sent five hours after the claim.", "amount": 5, "unit": "hours", "exception": false}
+{"ticket": "T149", "rule": "P19-R1", "quote": "Seventy-five euros paid.", "amount": 75, "unit": "EUR", "exception": false}
+{"ticket": "T149", "rule": "P19-R2", "quote": "Written on Saturday at 18:00, label sent on Monday at 10:00.", "unit": "hours", "start": "2026-10-31T18:00", "end": "2026-11-02T10:00", "exception": true}
+{"ticket": "T177", "rule": "P19-R1", "quote": "75 euros excess.", "amount": 75, "unit": "EUR", "exception": false}
+{"ticket": "T177", "rule": "P19-R2", "quote": "Label sent exactly one day later.", "amount": 24, "unit": "hours", "exception": false}
+{"ticket": "T199", "rule": "P19-R1", "quote": "75 EUR excess", "amount": 75, "unit": "EUR", "exception": false}
+{"ticket": "T199", "rule": "P19-R2", "quote": "label out after two hours.", "amount": 2, "unit": "hours", "exception": false}
+{"ticket": "T010", "rule": "P20-R1", "quote": "First claim this year", "amount": 1.0, "unit": "claims", "exception": false}
+{"ticket": "T010", "rule": "P20-R2", "quote": "150 euro voucher", "amount": 150.0, "unit": "EUR", "exception": false}
+{"ticket": "T042", "rule": "P20-R1", "quote": "her first claim", "amount": 1.0, "unit": "claims", "exception": false}
+{"ticket": "T042", "rule": "P20-R2", "quote": "Voucher over 120 euros", "amount": 120.0, "unit": "EUR", "exception": false}
+{"ticket": "T070", "rule": "P20-R1", "quote": "Second claim this year", "amount": 2.0, "unit": "claims", "exception": false}
+{"ticket": "T070", "rule": "P20-R2", "quote": "120 EUR voucher", "amount": 120.0, "unit": "EUR", "exception": false}
+{"ticket": "T102", "rule": "P20-R1", "quote": "first claim in 2026", "amount": 1.0, "unit": "claims", "exception": false}
+{"ticket": "T102", "rule": "P20-R2", "quote": "120 €", "amount": 120.0, "unit": "EUR", "exception": false}
+{"ticket": "T132", "rule": "P20-R1", "quote": "number two for him this year", "amount": 2.0, "unit": "claims", "exception": false}
+{"ticket": "T132", "rule": "P20-R2", "quote": "120 voucher", "amount": 120.0, "unit": "EUR", "exception": false}
+{"ticket": "T164", "rule": "P20-R1", "quote": "No earlier claims this year", "amount": 1.0, "unit": "claims", "exception": false}
+{"ticket": "T164", "rule": "P20-R2", "quote": "Voucher 120 euros", "amount": 120.0, "unit": "EUR", "exception": false}
+{"ticket": "T184", "rule": "P20-R1", "quote": "Her 2nd claim of the year", "amount": 2.0, "unit": "claims", "exception": false}
+{"ticket": "T184", "rule": "P20-R2", "quote": "Voucher of one hundred and twenty euros", "amount": 120.0, "unit": "EUR", "exception": false}
+{"ticket": "T013", "rule": "P21-R1", "quote": "Asked for proof of purchase", "choice": "purchase", "exception": false}
+{"ticket": "T013", "rule": "P21-R2", "quote": "three working days", "amount": 3, "unit": "working days", "exception": false}
+{"ticket": "T056", "rule": "P21-R1", "quote": "Got the invoice from the customer as proof of purchase", "choice": "purchase", "exception": false}
+{"ticket": "T056", "rule": "P21-R2", "quote": "Fraud needed seven working days", "amount": 7, "unit": "working days", "exception": false}
+{"ticket": "T089", "rule": "P21-R1", "quote": "Requested the purchase receipt", "choice": "purchase", "exception": false}
+{"ticket": "T089", "rule": "P21-R2", "quote": "six working days", "amount": 6, "unit": "working days", "exception": false}
+{"ticket": "T122", "rule": "P21-R1", "quote": "Asked for proof of purchase", "choice": "purchase", "exception": false}
+{"ticket": "T122", "rule": "P21-R2", "quote": "eight working days", "amount": 8, "unit": "working days", "exception": false}
+{"ticket": "T160", "rule": "P21-R1", "quote": "Proof of purchase requested", "choice": "purchase", "exception": false}
+{"ticket": "T160", "rule": "P21-R2", "quote": "six working days", "amount": 6, "unit": "working days", "exception": false}
+{"ticket": "T192", "rule": "P21-R1", "quote": "proof of purchase we had asked for", "choice": "purchase", "exception": false}
+{"ticket": "T192", "rule": "P21-R2", "quote": "Sent to Fraud on Tuesday 10 November", "start": "2026-11-10", "end": "2026-11-19", "exception": false}
+{"ticket": "T027", "rule": "P22-R1", "quote": "three hours", "amount": 3, "unit": "hours", "exception": false}
+{"ticket": "T027", "rule": "P22-R2", "quote": "partner mailbox", "choice": "mailbox", "exception": false}
+{"ticket": "T057", "rule": "P22-R1", "quote": "30 hours", "amount": 30, "unit": "hours", "exception": false}
+{"ticket": "T057", "rule": "P22-R2", "quote": "shared mailbox", "choice": "mailbox", "exception": false}
+{"ticket": "T092", "rule": "P22-R1", "quote": "Six hours", "amount": 6, "unit": "hours", "exception": false}
+{"ticket": "T092", "rule": "P22-R2", "quote": "shared mailbox", "choice": "mailbox", "exception": false}
+{"ticket": "T120", "rule": "P22-R1", "quote": "one hour", "amount": 1, "unit": "hours", "exception": false}
+{"ticket": "T120", "rule": "P22-R2", "quote": "shared inbox", "choice": "mailbox", "exception": false}
+{"ticket": "T150", "rule": "P22-R1", "quote": "26 hours", "amount": 26, "unit": "hours", "exception": false}
+{"ticket": "T150", "rule": "P22-R2", "quote": "Shared mailbox", "choice": "mailbox", "exception": false}
+{"ticket": "T182", "rule": "P22-R1", "quote": "Asked at 9, answered at 17:00", "start": "2026-11-17T09:00", "end": "2026-11-17T17:00", "exception": false}
+{"ticket": "T182", "rule": "P22-R2", "quote": "partner mailbox", "choice": "mailbox", "exception": false}
+{"ticket": "T029", "rule": "P23-R1", "quote": "15 euros inspection fee charged", "amount": 15, "unit": "EUR", "exception": false}
+{"ticket": "T029", "rule": "P23-R2", "quote": "three working days", "amount": 3, "unit": "working days", "exception": false}
+{"ticket": "T064", "rule": "P23-R1", "quote": "I did not charge anything", "amount": 0, "unit": "EUR", "exception": true}
+{"ticket": "T064", "rule": "P23-R2", "quote": "two working days later", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T095", "rule": "P23-R1", "quote": "Fee of 15 EUR", "amount": 15, "unit": "EUR", "exception": false}
+{"ticket": "T095", "rule": "P23-R2", "quote": "four working days after the check", "amount": 4, "unit": "working days", "exception": false}
+{"ticket": "T125", "rule": "P23-R1", "quote": "Inspection fee 15 €", "amount": 15, "unit": "EUR", "exception": false}
+{"ticket": "T125", "rule": "P23-R2", "quote": "sent back the next working day", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T155", "rule": "P23-R1", "quote": "no fee", "amount": 0, "unit": "EUR", "exception": true}
+{"ticket": "T155", "rule": "P23-R2", "quote": "within three working days", "amount": 3, "unit": "working days", "exception": false}
+{"ticket": "T185", "rule": "P23-R1", "quote": "15 euros", "amount": 15, "unit": "EUR", "exception": false}
+{"ticket": "T185", "rule": "P23-R2", "quote": "after 2 working days", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T031", "rule": "P24-R1", "quote": "offered 10 percent", "amount": 10, "unit": "percent", "exception": false}
+{"ticket": "T031", "rule": "P24-R2", "quote": "Called back one day", "amount": 24, "unit": "hours", "exception": false}
+{"ticket": "T066", "rule": "P24-R1", "quote": "Gave her 20% off", "amount": 20, "unit": "percent", "exception": false}
+{"ticket": "T066", "rule": "P24-R2", "quote": "Call back after five hours.", "amount": 5, "unit": "hours", "exception": false}
+{"ticket": "T099", "rule": "P24-R1", "quote": "Discount of five percent", "amount": 5, "unit": "percent", "exception": false}
+{"ticket": "T099", "rule": "P24-R2", "quote": "Call back two days", "amount": 48, "unit": "hours", "exception": false}
+{"ticket": "T126", "rule": "P24-R1", "quote": "10% discount", "amount": 10, "unit": "percent", "exception": false}
+{"ticket": "T126", "rule": "P24-R2", "quote": "waited 30 hours", "amount": 30, "unit": "hours", "exception": false}
+{"ticket": "T161", "rule": "P24-R1", "quote": "25 percent discount", "amount": 25, "unit": "percent", "exception": false}
+{"ticket": "T161", "rule": "P24-R2", "quote": "Called him back after 20 hours.", "amount": 20, "unit": "hours", "exception": false}
+{"ticket": "T188", "rule": "P24-R1", "quote": "agreed on 8 percent.", "amount": 8, "unit": "percent", "exception": false}
+{"ticket": "T188", "rule": "P24-R2", "quote": "Called after twelve hours.", "amount": 12, "unit": "hours", "exception": false}
+{"ticket": "T033", "rule": "P25-R1", "quote": "day 12", "amount": 12, "unit": "days", "exception": false}
+{"ticket": "T033", "rule": "P25-R2", "quote": "paid back 150 euros", "amount": 150, "exception": false}
+{"ticket": "T071", "rule": "P25-R1", "quote": "95 days", "amount": 95, "unit": "days", "exception": true}
+{"ticket": "T071", "rule": "P25-R2", "quote": "180 EUR for the repair paid back", "amount": 180, "exception": false}
+{"ticket": "T103", "rule": "P25-R1", "quote": "thirty days", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T103", "rule": "P25-R2", "quote": "paid back in full", "amount": 320, "exception": true}
+{"ticket": "T136", "rule": "P25-R1", "quote": "45 days", "amount": 45, "unit": "days", "exception": false}
+{"ticket": "T136", "rule": "P25-R2", "quote": "Refunded the 90 euro repair", "amount": 90, "exception": false}
+{"ticket": "T167", "rule": "P25-R1", "quote": "75 days", "amount": 75, "unit": "days", "exception": true}
+{"ticket": "T167", "rule": "P25-R2", "quote": "120 euros refunded", "amount": 120, "exception": false}
+{"ticket": "T195", "rule": "P25-R1", "quote": "twentieth day", "amount": 20, "unit": "days", "exception": false}
+{"ticket": "T195", "rule": "P25-R2", "quote": "260 EUR paid back", "amount": 260, "exception": true}
+{"ticket": "T025", "rule": "P26-R1", "quote": "Three photos of it received.", "amount": 3, "unit": "photos", "exception": false}
+{"ticket": "T025", "rule": "P26-R2", "quote": "Told the courier two days after the delivery.", "amount": 2, "unit": "days", "exception": false}
+{"ticket": "T060", "rule": "P26-R1", "quote": "Asked for one photo of the box", "amount": 1, "unit": "photos", "exception": false}
+{"ticket": "T060", "rule": "P26-R2", "quote": "Reported three days after delivery.", "amount": 3, "unit": "days", "exception": false}
+{"ticket": "T096", "rule": "P26-R1", "quote": "One picture of the box", "amount": 1, "unit": "photos", "exception": false}
+{"ticket": "T096", "rule": "P26-R2", "quote": "Damage reported to Relay on day five.", "amount": 5, "unit": "days", "exception": false}
+{"ticket": "T130", "rule": "P26-R1", "quote": "single photo of the box", "amount": 1, "unit": "photos", "exception": false}
+{"ticket": "T130", "rule": "P26-R2", "quote": "Courier informed the day after the delivery.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T156", "rule": "P26-R1", "quote": "One photo of the box", "amount": 1, "unit": "photos", "exception": false}
+{"ticket": "T156", "rule": "P26-R2", "quote": "Delivered on 27 October, reported on 2 November.", "unit": "days", "start": "2026-10-27", "end": "2026-11-02", "exception": false}
+{"ticket": "T189", "rule": "P26-R1", "quote": "one photo of the package", "amount": 1, "unit": "photos", "exception": false}
+{"ticket": "T189", "rule": "P26-R2", "quote": "Courier claim opened four days after delivery", "amount": 4, "unit": "days", "exception": false}
+{"ticket": "T016", "rule": "P27-R1", "quote": "74 percent", "amount": 74, "unit": "percent", "exception": false}
+{"ticket": "T016", "rule": "P27-R2", "quote": "partner shop", "choice": "shop", "exception": false}
+{"ticket": "T067", "rule": "P27-R1", "quote": "71%", "amount": 71, "unit": "percent", "exception": false}
+{"ticket": "T067", "rule": "P27-R2", "quote": "repair centre", "choice": "centre", "exception": false}
+{"ticket": "T105", "rule": "P27-R1", "quote": "91%", "amount": 91, "unit": "percent", "exception": true}
+{"ticket": "T105", "rule": "P27-R2", "quote": "repair centre", "choice": "centre", "exception": false}
+{"ticket": "T138", "rule": "P27-R1", "quote": "79 percent", "amount": 79, "unit": "percent", "exception": false}
+{"ticket": "T138", "rule": "P27-R2", "quote": "centre", "choice": "centre", "exception": false}
+{"ticket": "T169", "rule": "P27-R1", "quote": "88 percent", "amount": 88, "unit": "percent", "exception": true}
+{"ticket": "T169", "rule": "P27-R2", "quote": "repair centre", "choice": "centre", "exception": false}
+{"ticket": "T198", "rule": "P27-R1", "quote": "65%", "amount": 65, "unit": "percent", "exception": false}
+{"ticket": "T198", "rule": "P27-R2", "quote": "repair centre", "choice": "centre", "exception": false}
+{"ticket": "T014", "rule": "P28-R1", "quote": "Second amount back after two working days", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T014", "rule": "P28-R2", "quote": "SMS sent to him", "choice": "sms", "exception": false}
+{"ticket": "T048", "rule": "P28-R1", "quote": "Paid back within three working days", "amount": 3, "unit": "working days", "exception": false}
+{"ticket": "T048", "rule": "P28-R2", "quote": "wrote her an email", "choice": "email", "exception": false}
+{"ticket": "T083", "rule": "P28-R1", "quote": "Second charge returned the next working day", "amount": 1, "unit": "working days", "exception": false}
+{"ticket": "T083", "rule": "P28-R2", "quote": "Told him by email", "choice": "email", "exception": false}
+{"ticket": "T117", "rule": "P28-R1", "quote": "Refund of the duplicate took two working days", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T117", "rule": "P28-R2", "quote": "Information went out by email", "choice": "email", "exception": false}
+{"ticket": "T146", "rule": "P28-R1", "quote": "One paid back after three working days", "amount": 3, "unit": "working days", "exception": false}
+{"ticket": "T146", "rule": "P28-R2", "quote": "email with the details sent", "choice": "email", "exception": false}
+{"ticket": "T179", "rule": "P28-R1", "quote": "refunded in 2 working days", "amount": 2, "unit": "working days", "exception": false}
+{"ticket": "T179", "rule": "P28-R2", "quote": "customer informed by email", "choice": "email", "exception": false}
+{"ticket": "T028", "rule": "P29-R1", "quote": "Showed her ID card", "choice": "id", "exception": false}
+{"ticket": "T028", "rule": "P29-R2", "quote": "30 days", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T061", "rule": "P29-R1", "quote": "only had the order confirmation on his phone", "choice": "order", "exception": false}
+{"ticket": "T061", "rule": "P29-R2", "quote": "thirty days", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T100", "rule": "P29-R1", "quote": "Passport shown", "choice": "id", "exception": false}
+{"ticket": "T100", "rule": "P29-R2", "quote": "30 days", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T133", "rule": "P29-R1", "quote": "ID checked", "choice": "id", "exception": false}
+{"ticket": "T133", "rule": "P29-R2", "quote": "30-day", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T165", "rule": "P29-R1", "quote": "order email, no ID", "choice": "order", "exception": false}
+{"ticket": "T165", "rule": "P29-R2", "quote": "30 days", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T193", "rule": "P29-R1", "quote": "Identity card shown", "choice": "id", "exception": false}
+{"ticket": "T193", "rule": "P29-R2", "quote": "30 days", "amount": 30, "unit": "days", "exception": false}
+{"ticket": "T037", "rule": "P30-R1", "quote": "right when I closed the ticket", "amount": 0, "unit": "days", "exception": false}
+{"ticket": "T037", "rule": "P30-R2", "quote": "He came back after 12 days", "amount": 12, "unit": "days", "exception": false}
+{"ticket": "T074", "rule": "P30-R1", "quote": "Survey one day after closing.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T074", "rule": "P30-R2", "quote": "Reopened 47 days later", "amount": 47, "unit": "days", "exception": true}
+{"ticket": "T110", "rule": "P30-R1", "quote": "survey the next day.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T110", "rule": "P30-R2", "quote": "She wrote again after four weeks (28 days)", "amount": 28, "unit": "days", "exception": false}
+{"ticket": "T141", "rule": "P30-R1", "quote": "Survey on the same day.", "amount": 0, "unit": "days", "exception": false}
+{"ticket": "T141", "rule": "P30-R2", "quote": "Five days later", "amount": 5, "unit": "days", "exception": false}
+{"ticket": "T174", "rule": "P30-R1", "quote": "Survey after a day.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T174", "rule": "P30-R2", "quote": "Sixty-one days after closing", "amount": 61, "unit": "days", "exception": true}
+{"ticket": "T200", "rule": "P30-R1", "quote": "Survey sent one day later.", "amount": 1, "unit": "days", "exception": false}
+{"ticket": "T200", "rule": "P30-R2", "quote": "Reopened on day 30", "amount": 30, "unit": "days", "exception": false}

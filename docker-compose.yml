@@ -1,0 +1,35 @@
+# The whole flow on your computer: docker compose up
+# n8n: http://localhost:5680   mailbox: http://localhost:8026
+name: written-vs-done
+services:
+  app:
+    image: python:3.12-slim
+    working_dir: /app
+    command: python -m written_vs_done serve --host 0.0.0.0 --state /state/state.db
+    environment: { PYTHONDONTWRITEBYTECODE: "1" }
+    volumes: ["./:/app:ro", "state:/state"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8765/health')"]
+      interval: 5s
+      retries: 10
+  mailpit:
+    image: axllent/mailpit:latest
+    ports: ["127.0.0.1:8026:8025"]
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:2.48.8
+    depends_on: { app: { condition: service_healthy }, mailpit: { condition: service_started } }
+    ports: ["127.0.0.1:5680:5678"]
+    environment:
+      N8N_WEBHOOK_URL: http://localhost:5680/
+      N8N_ENCRYPTION_KEY: demo-only-not-a-secret
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      GENERIC_TIMEZONE: Europe/Berlin
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        n8n import:credentials --input=/flows/demo/mailbox.json
+        for flow in /flows/*.json; do n8n import:workflow --input=$$flow; done
+        for id in wvdSomethingBad1 wvdWeeklyCheck01 wvdDecisionForm1; do n8n publish:workflow --id=$$id; done
+        exec n8n start
+    volumes: ["./n8n:/flows:ro", "n8n:/home/node/.n8n"]
+volumes: { state: {}, n8n: {} }

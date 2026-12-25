@@ -1,0 +1,15 @@
+[
+  {
+    "id": "wvdMailbox000001",
+    "name": "Demo mailbox (Mailpit)",
+    "type": "smtp",
+    "data": {
+      "user": "",
+      "password": "",
+      "host": "mailpit",
+      "port": 1025,
+      "secure": false,
+      "disableStartTls": true
+    }
+  }
+]
